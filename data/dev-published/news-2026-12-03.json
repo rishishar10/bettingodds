@@ -1,0 +1,287 @@
+{
+ "checkedAt": "2026-12-04T01:06:43.457Z",
+ "officialReport": {
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_08_00PM.pdf",
+  "timeUtc": "2026-12-04T01:00:00.000Z"
+ },
+ "espnNotesAfterPublish": 1,
+ "changes": [
+  {
+   "playerId": "5105555",
+   "playerName": "Tobe Awaka",
+   "teamId": "4",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T00:45:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "2595516",
+   "playerName": "Norman Powell",
+   "teamId": "4",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T00:45:00.000Z",
+   "note": "Injury/Illness - Right Hamstring Strain"
+  },
+  {
+   "playerId": "4898010",
+   "playerName": "Jaylin Sellers",
+   "teamId": "4",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T00:45:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "5095151",
+   "playerName": "Caleb Wilson",
+   "teamId": "4",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T00:45:00.000Z",
+   "note": "Injury/Illness - Right Metacarpal Fracture"
+  },
+  {
+   "playerId": "4432158",
+   "playerName": "Evan Mobley",
+   "teamId": "5",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T00:45:00.000Z",
+   "note": "Injury/Illness - Left Great Toe Sprain"
+  },
+  {
+   "playerId": "4702134",
+   "playerName": "Norchad Omier",
+   "teamId": "5",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T00:45:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "5106268",
+   "playerName": "Nae'Qwan Tomlin",
+   "teamId": "5",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T00:45:00.000Z",
+   "note": "Injury/Illness - Low Back Stress Reaction"
+  },
+  {
+   "playerId": "5106261",
+   "playerName": "Ernest Udeh Jr.",
+   "teamId": "5",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T00:45:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "4431786",
+   "playerName": "Keshad Johnson",
+   "teamId": "14",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T00:15:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "4578893",
+   "playerName": "Vit Krejci",
+   "teamId": "22",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T01:00:00.000Z",
+   "note": "Injury/Illness - Left Ankle Fracture"
+  },
+  {
+   "playerId": "6606",
+   "playerName": "Damian Lillard",
+   "teamId": "22",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T01:00:00.000Z",
+   "note": "Injury/Illness - Right Calf Injury Management"
+  },
+  {
+   "playerId": "4914336",
+   "playerName": "Shaedon Sharpe",
+   "teamId": "22",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T01:00:00.000Z",
+   "note": "Injury/Illness - Right Meniscus Surgery"
+  },
+  {
+   "playerId": "4066211",
+   "playerName": "Robert Williams III",
+   "teamId": "22",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T01:00:00.000Z",
+   "note": "Injury/Illness - Gastrointestinal Illness"
+  },
+  {
+   "playerId": "4684682",
+   "playerName": "Jonas Aidoo",
+   "teamId": "26",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T01:00:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "4683736",
+   "playerName": "Kobe Bufkin",
+   "teamId": "26",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T01:00:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "4432811",
+   "playerName": "Josh Green",
+   "teamId": "26",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T01:00:00.000Z",
+   "note": "Injury/Illness - Right Ankle Sprain"
+  },
+  {
+   "playerId": "4433618",
+   "playerName": "Harrison Ingram",
+   "teamId": "26",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T01:00:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "4277961",
+   "playerName": "Jaren Jackson Jr.",
+   "teamId": "26",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T01:00:00.000Z",
+   "note": "Injury/Illness - Right MCL Tear"
+  },
+  {
+   "playerId": "4066336",
+   "playerName": "Lauri Markkanen",
+   "teamId": "26",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T01:00:00.000Z",
+   "note": "Injury/Illness - Right Hand Fracture"
+  },
+  {
+   "playerId": "3133602",
+   "playerName": "Svi Mykhailiuk",
+   "teamId": "26",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T01:00:00.000Z",
+   "note": "Injury/Illness - Left Calf Strain"
+  },
+  {
+   "playerId": "4432187",
+   "playerName": "Reece Beekman",
+   "teamId": "27",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T00:15:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "4432907",
+   "playerName": "Justin Champagnie",
+   "teamId": "27",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T00:15:00.000Z",
+   "note": "Injury/Illness - Right Foot Surgery"
+  },
+  {
+   "playerId": "5105841",
+   "playerName": "Felix Okpara",
+   "teamId": "27",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T00:15:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "4997537",
+   "playerName": "Tristan Vukcevic",
+   "teamId": "27",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T00:15:00.000Z",
+   "note": "Injury/Illness - Left Hip Impingement"
+  },
+  {
+   "playerId": "4606840",
+   "playerName": "Jamir Watkins",
+   "teamId": "27",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T00:15:00.000Z",
+   "note": "Injury/Illness - Left ACL Repair / Surgery"
+  }
+ ],
+ "rows": {},
+ "update": null
+}

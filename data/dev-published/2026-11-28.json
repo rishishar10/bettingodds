@@ -1,0 +1,77 @@
+{
+ "boardDate": "2026-11-28",
+ "publishedAt": "2026-11-28T19:01:08.747Z",
+ "buildTimeUtc": "2026-11-28T19:00:49.810Z",
+ "modelVersion": "heuristic-v2",
+ "label": "disagreement only, no demonstrated edge",
+ "shrunk": true,
+ "SHRINK": 0.9485,
+ "ruleHash": null,
+ "evMin": 0.08,
+ "injury": null,
+ "games": [
+  {
+   "gameId": "401910046",
+   "tipUtc": "2026-11-28T22:00:00.000Z",
+   "home": "WSH",
+   "away": "ORL",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910047",
+   "tipUtc": "2026-11-28T23:00:00.000Z",
+   "home": "CHA",
+   "away": "BKN",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910048",
+   "tipUtc": "2026-11-29T01:00:00.000Z",
+   "home": "CHI",
+   "away": "IND",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910049",
+   "tipUtc": "2026-11-29T01:00:00.000Z",
+   "home": "MIL",
+   "away": "OKC",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910050",
+   "tipUtc": "2026-11-29T01:30:00.000Z",
+   "home": "HOU",
+   "away": "PHI",
+   "hasOdds": false,
+   "eventId": null
+  }
+ ],
+ "teams": {
+  "4": "CHI",
+  "10": "HOU",
+  "11": "IND",
+  "15": "MIL",
+  "17": "BKN",
+  "19": "ORL",
+  "20": "PHI",
+  "25": "OKC",
+  "27": "WSH",
+  "30": "CHA"
+ },
+ "rows": [],
+ "conditional": [],
+ "coverage": {},
+ "unmatchedNames": 0,
+ "anomalies": [],
+ "emptyReason": "Skipped to save free-plan odds credits for bigger slates before they reset (26 left, 1 bigger slates still to cover).",
+ "availability": {},
+ "missingEvents": [],
+ "closeCollected": false,
+ "dryRun": true,
+ "skipped": true
+}
