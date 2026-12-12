@@ -1,0 +1,155 @@
+{
+ "checkedAt": "2026-12-06T07:37:00.781Z",
+ "officialReport": {
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_09_45PM.pdf",
+  "timeUtc": "2026-12-06T02:45:00.000Z"
+ },
+ "espnNotesAfterPublish": 3,
+ "changes": [
+  {
+   "playerId": "4432166",
+   "playerName": "Cade Cunningham",
+   "teamId": "8",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-06T00:15:00.000Z",
+   "note": "Injury/Illness - Right Knee Tendinopathy"
+  },
+  {
+   "playerId": "4433621",
+   "playerName": "Jalen Duren",
+   "teamId": "8",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-06T00:15:00.000Z",
+   "note": "Injury/Illness - Right Hamstring Strain, Left Ankle Sprain"
+  },
+  {
+   "playerId": "5107818",
+   "playerName": "Isaac Jones",
+   "teamId": "8",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-06T00:15:00.000Z",
+   "note": "Coach's Decision"
+  },
+  {
+   "playerId": "2990962",
+   "playerName": "Taurean Prince",
+   "teamId": "8",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-06T00:15:00.000Z",
+   "note": "Injury/Illness - Right Knee Arthroscopy"
+  },
+  {
+   "playerId": "3995",
+   "playerName": "Jrue Holiday",
+   "teamId": "22",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-06T02:45:00.000Z",
+   "note": "Injury/Illness - Left Shoulder Inflammation / Soreness"
+  },
+  {
+   "playerId": "4578893",
+   "playerName": "Vit Krejci",
+   "teamId": "22",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-06T02:45:00.000Z",
+   "note": "Injury/Illness - Left Ankle Fracture"
+  },
+  {
+   "playerId": "6606",
+   "playerName": "Damian Lillard",
+   "teamId": "22",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-06T02:45:00.000Z",
+   "note": "Injury/Illness - Right Calf Injury Management"
+  },
+  {
+   "playerId": "4914336",
+   "playerName": "Shaedon Sharpe",
+   "teamId": "22",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-06T02:45:00.000Z",
+   "note": "Injury/Illness - Right Meniscus Surgery"
+  },
+  {
+   "playerId": "5041935",
+   "playerName": "Cameron Boozer",
+   "teamId": "29",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-06T02:45:00.000Z",
+   "note": "Injury/Illness - Right Medial Ankle Sprain"
+  },
+  {
+   "playerId": "2991070",
+   "playerName": "Jerami Grant",
+   "teamId": "29",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-06T02:45:00.000Z",
+   "note": "Injury/Illness - Left Calf Strain"
+  },
+  {
+   "playerId": "5105550",
+   "playerName": "GG Jackson",
+   "teamId": "29",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-06T02:45:00.000Z",
+   "note": "Injury/Illness - Left 5th Metatarsal Fracture"
+  },
+  {
+   "playerId": "5231919",
+   "playerName": "Karim Lopez",
+   "teamId": "29",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-06T02:45:00.000Z",
+   "note": "G League - On Assignment"
+  },
+  {
+   "playerId": "4431785",
+   "playerName": "Scotty Pippen Jr.",
+   "teamId": "29",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-06T02:45:00.000Z",
+   "note": "Injury/Illness - Lumbar Disc Herniation"
+  }
+ ],
+ "rows": {},
+ "update": null
+}
