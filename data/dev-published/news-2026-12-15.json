@@ -1,0 +1,188 @@
+{
+ "checkedAt": "2026-12-16T07:42:11.243Z",
+ "officialReport": {
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_10_45PM.pdf",
+  "timeUtc": "2026-12-16T03:45:00.000Z"
+ },
+ "espnNotesAfterPublish": 2,
+ "changes": [
+  {
+   "playerId": "4702099",
+   "playerName": "Zack Austin",
+   "teamId": "5",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-16T00:45:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "4997530",
+   "playerName": "Khalifa Diop",
+   "teamId": "5",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-16T00:45:00.000Z",
+   "note": "G League - On Assignment"
+  },
+  {
+   "playerId": "5106268",
+   "playerName": "Nae'Qwan Tomlin",
+   "teamId": "5",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-16T00:45:00.000Z",
+   "note": "Injury/Illness - Low Back Stress Reaction"
+  },
+  {
+   "playerId": "5106261",
+   "playerName": "Ernest Udeh Jr.",
+   "teamId": "5",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-16T00:45:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "4433607",
+   "playerName": "DaRon Holmes II",
+   "teamId": "7",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-16T03:45:00.000Z",
+   "note": "G League - On Assignment"
+  },
+  {
+   "playerId": "4565698",
+   "playerName": "Bryce Hopkins",
+   "teamId": "7",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-16T03:45:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "4592427",
+   "playerName": "Spencer Jones",
+   "teamId": "7",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-16T03:45:00.000Z",
+   "note": "Injury/Illness - Left Thumb Sprain"
+  },
+  {
+   "playerId": "5105592",
+   "playerName": "Cam Whitmore",
+   "teamId": "7",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-16T03:45:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "3995",
+   "playerName": "Jrue Holiday",
+   "teamId": "22",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-16T03:45:00.000Z",
+   "note": "Injury/Illness - Left Shoulder Strain"
+  },
+  {
+   "playerId": "4578893",
+   "playerName": "Vit Krejci",
+   "teamId": "22",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-16T03:45:00.000Z",
+   "note": "Injury/Illness - Left Ankle Fracture"
+  },
+  {
+   "playerId": "6606",
+   "playerName": "Damian Lillard",
+   "teamId": "22",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-16T03:45:00.000Z",
+   "note": "Injury/Illness - Right Calf Injury Management"
+  },
+  {
+   "playerId": "4914336",
+   "playerName": "Shaedon Sharpe",
+   "teamId": "22",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-16T03:45:00.000Z",
+   "note": "Injury/Illness - Right Meniscus Surgery"
+  },
+  {
+   "playerId": "4066259",
+   "playerName": "De'Aaron Fox",
+   "teamId": "24",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-16T00:45:00.000Z",
+   "note": "Injury/Illness - Right Hamstring Strain"
+  },
+  {
+   "playerId": "5037871",
+   "playerName": "Dylan Harper",
+   "teamId": "24",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-16T00:45:00.000Z",
+   "note": "Injury/Illness - Right Ankle Soreness"
+  },
+  {
+   "playerId": "4395723",
+   "playerName": "Keldon Johnson",
+   "teamId": "24",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-16T00:45:00.000Z",
+   "note": "Injury/Illness - Right Hamstring Strain"
+  },
+  {
+   "playerId": "3064560",
+   "playerName": "Luke Kornet",
+   "teamId": "24",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-16T00:45:00.000Z",
+   "note": "Personal Reasons"
+  }
+ ],
+ "rows": {},
+ "update": null
+}

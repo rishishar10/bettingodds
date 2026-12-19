@@ -1,0 +1,78 @@
+{
+ "checkedAt": "2026-12-13T06:24:04.716Z",
+ "officialReport": {
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_09_45PM.pdf",
+  "timeUtc": "2026-12-13T02:45:00.000Z"
+ },
+ "espnNotesAfterPublish": 9,
+ "changes": [
+  {
+   "playerId": "4277843",
+   "playerName": "Gary Trent Jr.",
+   "teamId": "15",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-12T21:45:00.000Z",
+   "note": "Injury/Illness - Left Adductor soreness"
+  },
+  {
+   "playerId": "5279133",
+   "playerName": "Joan Beringer",
+   "teamId": "16",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-13T01:45:00.000Z",
+   "note": "Injury/Illness - Left Knee Soreness"
+  },
+  {
+   "playerId": "4432247",
+   "playerName": "Jaylen Clark",
+   "teamId": "16",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-13T01:45:00.000Z",
+   "note": "Injury/Illness - Right Hamstring Strain"
+  },
+  {
+   "playerId": "4432847",
+   "playerName": "Terrence Shannon Jr.",
+   "teamId": "16",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-13T01:45:00.000Z",
+   "note": "Injury/Illness - Left Wrist Contusion"
+  },
+  {
+   "playerId": "4593034",
+   "playerName": "Alex Morales",
+   "teamId": "19",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-13T00:15:00.000Z",
+   "note": "Injury/Illness - Left Thumb Sprain"
+  },
+  {
+   "playerId": "4066268",
+   "playerName": "Duop Reath",
+   "teamId": "21",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-13T01:45:00.000Z",
+   "note": "G League - Two- Way"
+  }
+ ],
+ "rows": {},
+ "update": null
+}

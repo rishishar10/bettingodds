@@ -1,0 +1,97 @@
+{
+ "boardDate": "2026-11-30",
+ "publishedAt": "2026-11-30T19:01:16.292Z",
+ "buildTimeUtc": "2026-11-30T19:00:58.485Z",
+ "modelVersion": "heuristic-v2",
+ "label": "disagreement only, no demonstrated edge",
+ "shrunk": true,
+ "SHRINK": 0.9485,
+ "ruleHash": null,
+ "evMin": 0.08,
+ "injury": null,
+ "games": [
+  {
+   "gameId": "401910061",
+   "tipUtc": "2026-12-01T00:00:00.000Z",
+   "home": "CHA",
+   "away": "WSH",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910062",
+   "tipUtc": "2026-12-01T00:00:00.000Z",
+   "home": "DET",
+   "away": "DEN",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910063",
+   "tipUtc": "2026-12-01T00:30:00.000Z",
+   "home": "BKN",
+   "away": "OKC",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910064",
+   "tipUtc": "2026-12-01T00:30:00.000Z",
+   "home": "HOU",
+   "away": "LAL",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910065",
+   "tipUtc": "2026-12-01T01:00:00.000Z",
+   "home": "DAL",
+   "away": "BOS",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910066",
+   "tipUtc": "2026-12-01T01:00:00.000Z",
+   "home": "MIL",
+   "away": "SA",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910067",
+   "tipUtc": "2026-12-01T03:00:00.000Z",
+   "home": "SAC",
+   "away": "NO",
+   "hasOdds": false,
+   "eventId": null
+  }
+ ],
+ "teams": {
+  "2": "BOS",
+  "3": "NO",
+  "6": "DAL",
+  "7": "DEN",
+  "8": "DET",
+  "10": "HOU",
+  "13": "LAL",
+  "15": "MIL",
+  "17": "BKN",
+  "23": "SAC",
+  "24": "SA",
+  "25": "OKC",
+  "27": "WSH",
+  "30": "CHA"
+ },
+ "rows": [],
+ "conditional": [],
+ "coverage": {},
+ "unmatchedNames": 0,
+ "anomalies": [],
+ "emptyReason": "Skipped to save free-plan odds credits for bigger slates before they reset (26 left, 1 bigger slates still to cover).",
+ "availability": {},
+ "missingEvents": [],
+ "closeCollected": false,
+ "dryRun": true,
+ "skipped": true
+}

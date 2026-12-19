@@ -1,0 +1,37 @@
+{
+ "boardDate": "2026-12-11",
+ "publishedAt": "2026-12-11T19:00:55.386Z",
+ "buildTimeUtc": "2026-12-11T19:00:45.430Z",
+ "modelVersion": "heuristic-v2",
+ "label": "disagreement only, no demonstrated edge",
+ "shrunk": true,
+ "SHRINK": 0.9485,
+ "ruleHash": null,
+ "evMin": 0.08,
+ "injury": null,
+ "games": [
+  {
+   "gameId": "401909456",
+   "tipUtc": "2026-12-12T01:00:00.000Z",
+   "home": "BOS",
+   "away": "SA",
+   "hasOdds": false,
+   "eventId": null
+  }
+ ],
+ "teams": {
+  "2": "BOS",
+  "24": "SA"
+ },
+ "rows": [],
+ "conditional": [],
+ "coverage": {},
+ "unmatchedNames": 0,
+ "anomalies": [],
+ "emptyReason": "Light slate (1 game) skipped to save free-plan odds credits.",
+ "availability": {},
+ "missingEvents": [],
+ "closeCollected": false,
+ "dryRun": true,
+ "skipped": true
+}
