@@ -1,0 +1,67 @@
+{
+ "checkedAt": "2026-12-07T04:13:52.408Z",
+ "officialReport": {
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_08_45PM.pdf",
+  "timeUtc": "2026-12-07T01:45:00.000Z"
+ },
+ "espnNotesAfterPublish": 5,
+ "changes": [
+  {
+   "playerId": "5041951",
+   "playerName": "Meleek Thomas",
+   "teamId": "5",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-06T22:45:00.000Z",
+   "note": "Injury/Illness - Illness"
+  },
+  {
+   "playerId": "4431671",
+   "playerName": "Jaden McDaniels",
+   "teamId": "16",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-06T23:45:00.000Z",
+   "note": "Injury/Illness - Illness"
+  },
+  {
+   "playerId": "3934719",
+   "playerName": "OG Anunoby",
+   "teamId": "18",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-06T22:45:00.000Z",
+   "note": "Injury/Illness - Right Hamstring Tightness"
+  },
+  {
+   "playerId": "4592714",
+   "playerName": "Pat Spencer",
+   "teamId": "21",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-06T20:15:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "5105800",
+   "playerName": "Josh Dix",
+   "teamId": "25",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-06T23:45:00.000Z",
+   "note": "G League - Two- Way"
+  }
+ ],
+ "rows": {},
+ "update": null
+}

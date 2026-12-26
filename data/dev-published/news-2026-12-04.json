@@ -1,0 +1,122 @@
+{
+ "checkedAt": "2026-12-05T07:49:23.752Z",
+ "officialReport": {
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_09_15PM.pdf",
+  "timeUtc": "2026-12-05T02:15:00.000Z"
+ },
+ "espnNotesAfterPublish": 3,
+ "changes": [
+  {
+   "playerId": "4712863",
+   "playerName": "Mouhamed Gueye",
+   "teamId": "1",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T23:45:00.000Z",
+   "note": "Injury/Illness - Left Foot Fracture"
+  },
+  {
+   "playerId": "2490149",
+   "playerName": "CJ McCollum",
+   "teamId": "1",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T23:45:00.000Z",
+   "note": "Injury/Illness - Left Calf Strain"
+  },
+  {
+   "playerId": "4873201",
+   "playerName": "Asa Newell",
+   "teamId": "1",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T23:45:00.000Z",
+   "note": "Injury/Illness - Left Great Toe Surgery"
+  },
+  {
+   "playerId": "4431714",
+   "playerName": "Jalen Wilson",
+   "teamId": "1",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T23:45:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "5279129",
+   "playerName": "Sergio de Larrea",
+   "teamId": "6",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-05T02:15:00.000Z",
+   "note": "Injury/Illness - Right Knee Sprain"
+  },
+  {
+   "playerId": "4683688",
+   "playerName": "Dereck Lively II",
+   "teamId": "6",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-05T02:15:00.000Z",
+   "note": "Injury/Illness - Right Foot Surgery"
+  },
+  {
+   "playerId": "3138160",
+   "playerName": "Caleb Martin",
+   "teamId": "6",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-05T02:15:00.000Z",
+   "note": "Injury/Illness - Left Ankle Sprain"
+  },
+  {
+   "playerId": "4432107",
+   "playerName": "Marcus Sasser",
+   "teamId": "6",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-05T02:15:00.000Z",
+   "note": "Injury/Illness - Left Tibialis Posterior Tendinopathy"
+  },
+  {
+   "playerId": "3917376",
+   "playerName": "Jaylen Brown",
+   "teamId": "20",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T23:45:00.000Z",
+   "note": "Injury/Illness - Left Hamstring Injury Management"
+  },
+  {
+   "playerId": "3912848",
+   "playerName": "Dean Wade",
+   "teamId": "20",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-04T23:45:00.000Z",
+   "note": "Injury/Illness - Left Hamstring Injury Management"
+  }
+ ],
+ "rows": {},
+ "update": null
+}

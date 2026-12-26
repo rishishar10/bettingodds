@@ -1,0 +1,57 @@
+{
+ "boardDate": "2026-12-22",
+ "publishedAt": "2026-12-22T19:01:31.440Z",
+ "buildTimeUtc": "2026-12-22T19:01:29.275Z",
+ "modelVersion": "heuristic-v2",
+ "label": "disagreement only, no demonstrated edge",
+ "shrunk": true,
+ "SHRINK": 0.9485,
+ "ruleHash": null,
+ "evMin": 0.08,
+ "injury": null,
+ "games": [
+  {
+   "gameId": "401910169",
+   "tipUtc": "2026-12-23T00:00:00.000Z",
+   "home": "WSH",
+   "away": "TOR",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910170",
+   "tipUtc": "2026-12-23T01:00:00.000Z",
+   "home": "OKC",
+   "away": "DET",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910171",
+   "tipUtc": "2026-12-23T03:30:00.000Z",
+   "home": "GS",
+   "away": "DAL",
+   "hasOdds": false,
+   "eventId": null
+  }
+ ],
+ "teams": {
+  "6": "DAL",
+  "8": "DET",
+  "9": "GS",
+  "25": "OKC",
+  "27": "WSH",
+  "28": "TOR"
+ },
+ "rows": [],
+ "conditional": [],
+ "coverage": {},
+ "unmatchedNames": 0,
+ "anomalies": [],
+ "emptyReason": "Light slate (3 games) skipped to save free-plan odds credits.",
+ "availability": {},
+ "missingEvents": [],
+ "closeCollected": false,
+ "dryRun": true,
+ "skipped": true
+}

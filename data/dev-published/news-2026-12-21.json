@@ -1,0 +1,298 @@
+{
+ "checkedAt": "2026-12-22T06:45:28.821Z",
+ "officialReport": {
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_10_15PM.pdf",
+  "timeUtc": "2026-12-22T03:15:00.000Z"
+ },
+ "espnNotesAfterPublish": 20,
+ "changes": [
+  {
+   "playerId": "4576087",
+   "playerName": "Peyton Watson",
+   "teamId": "5",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-21T23:45:00.000Z",
+   "note": "Injury/Illness - Low Back Soreness"
+  },
+  {
+   "playerId": "4396993",
+   "playerName": "Tyrese Haliburton",
+   "teamId": "11",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T02:45:00.000Z",
+   "note": "Injury/Illness - Left Hamstring Strain"
+  },
+  {
+   "playerId": "4592829",
+   "playerName": "Quenton Jackson",
+   "teamId": "11",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T02:45:00.000Z",
+   "note": "Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture)"
+  },
+  {
+   "playerId": "2530530",
+   "playerName": "T.J. McConnell",
+   "teamId": "11",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T02:45:00.000Z",
+   "note": "Injury/Illness - Left Hamstring Injury"
+  },
+  {
+   "playerId": "4433076",
+   "playerName": "Ben Sheppard",
+   "teamId": "11",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T02:45:00.000Z",
+   "note": "Injury/Illness - Left Meniscus Surgery"
+  },
+  {
+   "playerId": "5105854",
+   "playerName": "Braden Smith",
+   "teamId": "11",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T02:45:00.000Z",
+   "note": "Injury/Illness - Illness"
+  },
+  {
+   "playerId": "6580",
+   "playerName": "Bradley Beal",
+   "teamId": "12",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T03:15:00.000Z",
+   "note": "Injury/Illness - Right Knee Injury Management"
+  },
+  {
+   "playerId": "4396907",
+   "playerName": "Darius Garland",
+   "teamId": "12",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T03:15:00.000Z",
+   "note": "Rest"
+  },
+  {
+   "playerId": "4432170",
+   "playerName": "Isaiah Jackson",
+   "teamId": "12",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T03:15:00.000Z",
+   "note": "Injury/Illness - Illness"
+  },
+  {
+   "playerId": "4396818",
+   "playerName": "Jordan Miller",
+   "teamId": "12",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T03:15:00.000Z",
+   "note": "Injury/Illness - Left Rotator Cuff Surgery"
+  },
+  {
+   "playerId": "5060631",
+   "playerName": "Adou Thiero",
+   "teamId": "13",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T02:45:00.000Z",
+   "note": "Injury/Illness - Left Orbital Contusion"
+  },
+  {
+   "playerId": "4395725",
+   "playerName": "Tyler Herro",
+   "teamId": "15",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T00:45:00.000Z",
+   "note": "Injury/Illness - Lumbar Spine Spasm"
+  },
+  {
+   "playerId": "4432848",
+   "playerName": "Jaime Jaquez Jr.",
+   "teamId": "15",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T00:45:00.000Z",
+   "note": "Injury/Illness - Left Ankle Synovitis"
+  },
+  {
+   "playerId": "3134907",
+   "playerName": "Kyle Kuzma",
+   "teamId": "15",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T00:45:00.000Z",
+   "note": "Injury/Illness - Right Adductor Injury Management"
+  },
+  {
+   "playerId": "2991043",
+   "playerName": "Caris LeVert",
+   "teamId": "15",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T00:45:00.000Z",
+   "note": "Injury/Illness - Left Patellar Tendinopathy"
+  },
+  {
+   "playerId": "3133628",
+   "playerName": "Myles Turner",
+   "teamId": "15",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T00:45:00.000Z",
+   "note": "Injury/Illness - Right MCL Sprain"
+  },
+  {
+   "playerId": "3155526",
+   "playerName": "Dillon Brooks",
+   "teamId": "21",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T00:45:00.000Z",
+   "note": "Injury/Illness - Left Knee Tendon Strain"
+  },
+  {
+   "playerId": "4278585",
+   "playerName": "Collin Gillespie",
+   "teamId": "21",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T00:45:00.000Z",
+   "note": "Injury/Illness - Right Ankle Sprain"
+  },
+  {
+   "playerId": "5041953",
+   "playerName": "Koa Peat",
+   "teamId": "21",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T00:45:00.000Z",
+   "note": "Injury/Illness - Left Ankle Boney Edema"
+  },
+  {
+   "playerId": "4431695",
+   "playerName": "Drew Timme",
+   "teamId": "21",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T00:45:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "4701232",
+   "playerName": "Mark Williams",
+   "teamId": "21",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T00:45:00.000Z",
+   "note": "Injury/Illness - Left Shoulder Surgery"
+  },
+  {
+   "playerId": "5105550",
+   "playerName": "GG Jackson",
+   "teamId": "29",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T00:45:00.000Z",
+   "note": "Injury/Illness - Left 5th Metatarsal Fracture"
+  },
+  {
+   "playerId": "4065733",
+   "playerName": "Ty Jerome",
+   "teamId": "29",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T00:45:00.000Z",
+   "note": "Injury/Illness - Right Hamstring Strain"
+  },
+  {
+   "playerId": "5231919",
+   "playerName": "Karim Lopez",
+   "teamId": "29",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T00:45:00.000Z",
+   "note": "Injury/Illness - Right Hamstring Strain"
+  },
+  {
+   "playerId": "4683934",
+   "playerName": "Jahmai Mashack",
+   "teamId": "29",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T00:45:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "4593016",
+   "playerName": "Quinten Post",
+   "teamId": "29",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-22T00:45:00.000Z",
+   "note": "Injury/Illness - Left Ankle Sprain"
+  }
+ ],
+ "rows": {},
+ "update": null
+}

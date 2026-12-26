@@ -1,0 +1,102 @@
+{
+ "checkedAt": "2026-12-08T04:59:14.319Z",
+ "officialReport": {
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_07_45PM.pdf",
+  "timeUtc": "2026-12-08T00:45:00.000Z"
+ },
+ "espnNotesAfterPublish": 4,
+ "changes": [
+  {
+   "playerId": "4871145",
+   "playerName": "Josh Giddey",
+   "teamId": "4",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-08T00:45:00.000Z",
+   "note": "Injury/Illness - Right Hamstring Tightness / Soreness"
+  },
+  {
+   "playerId": "3032977",
+   "playerName": "Giannis Antetokounmpo",
+   "teamId": "14",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-07T23:45:00.000Z",
+   "note": "Injury/Illness - Left Toe Soreness"
+  },
+  {
+   "playerId": "4395625",
+   "playerName": "RJ Barrett",
+   "teamId": "28",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-08T00:15:00.000Z",
+   "note": "Return to Competition Reconditioning"
+  }
+ ],
+ "rows": {
+  "47d21aa0e127c074ea66dd811163731b|4432822|reb|2.5|under": [
+   {
+    "playerId": "4871145",
+    "playerName": "Josh Giddey",
+    "teamId": "4",
+    "from": "active",
+    "to": "out",
+    "status": "out",
+    "source": "official",
+    "sourceTime": "2026-12-08T00:45:00.000Z",
+    "note": "Injury/Illness - Right Hamstring Tightness / Soreness",
+    "kind": "teammate"
+   }
+  ],
+  "47d21aa0e127c074ea66dd811163731b|4432822|pts|8.5|under": [
+   {
+    "playerId": "4871145",
+    "playerName": "Josh Giddey",
+    "teamId": "4",
+    "from": "active",
+    "to": "out",
+    "status": "out",
+    "source": "official",
+    "sourceTime": "2026-12-08T00:45:00.000Z",
+    "note": "Injury/Illness - Right Hamstring Tightness / Soreness",
+    "kind": "teammate"
+   }
+  ],
+  "47d21aa0e127c074ea66dd811163731b|4395626|pts|12.5|over": [
+   {
+    "playerId": "4871145",
+    "playerName": "Josh Giddey",
+    "teamId": "4",
+    "from": "active",
+    "to": "out",
+    "status": "out",
+    "source": "official",
+    "sourceTime": "2026-12-08T00:45:00.000Z",
+    "note": "Injury/Illness - Right Hamstring Tightness / Soreness",
+    "kind": "teammate"
+   }
+  ],
+  "47d21aa0e127c074ea66dd811163731b|4397189|reb|8.5|under": [
+   {
+    "playerId": "4871145",
+    "playerName": "Josh Giddey",
+    "teamId": "4",
+    "from": "active",
+    "to": "out",
+    "status": "out",
+    "source": "official",
+    "sourceTime": "2026-12-08T00:45:00.000Z",
+    "note": "Injury/Illness - Right Hamstring Tightness / Soreness",
+    "kind": "teammate"
+   }
+  ]
+ },
+ "update": null
+}
