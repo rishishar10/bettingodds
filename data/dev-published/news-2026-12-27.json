@@ -1,0 +1,383 @@
+{
+ "checkedAt": "2026-12-28T06:39:16.309Z",
+ "officialReport": {
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_08_45PM.pdf",
+  "timeUtc": "2026-12-28T01:45:00.000Z"
+ },
+ "espnNotesAfterPublish": 27,
+ "changes": [
+  {
+   "playerId": "4712863",
+   "playerName": "Mouhamed Gueye",
+   "teamId": "1",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-27T23:45:00.000Z",
+   "note": "Injury/Illness - Left Foot Fracture"
+  },
+  {
+   "playerId": "4701230",
+   "playerName": "Jalen Johnson",
+   "teamId": "1",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-27T23:45:00.000Z",
+   "note": "Injury/Illness - Left Ankle Sprain"
+  },
+  {
+   "playerId": "4280151",
+   "playerName": "Corey Kispert",
+   "teamId": "1",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-27T23:45:00.000Z",
+   "note": "Personal Reasons"
+  },
+  {
+   "playerId": "2490149",
+   "playerName": "CJ McCollum",
+   "teamId": "1",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-27T23:45:00.000Z",
+   "note": "Injury/Illness - Left Calf Strain"
+  },
+  {
+   "playerId": "4873201",
+   "playerName": "Asa Newell",
+   "teamId": "1",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-27T23:45:00.000Z",
+   "note": "Injury/Illness - Left Great Toe Surgery"
+  },
+  {
+   "playerId": "4397183",
+   "playerName": "Aaron Wiggins",
+   "teamId": "1",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-27T23:45:00.000Z",
+   "note": "Injury/Illness - Left Achilles Tendinitis / Tendinopathy"
+  },
+  {
+   "playerId": "4397882",
+   "playerName": "Tolu Smith",
+   "teamId": "8",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-27T23:45:00.000Z",
+   "note": "Injury/Illness - Left Knee Sprain"
+  },
+  {
+   "playerId": "5157066",
+   "playerName": "Johnny Furphy",
+   "teamId": "11",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-28T00:45:00.000Z",
+   "note": "Injury/Illness - Right Knee Injury Management"
+  },
+  {
+   "playerId": "4396993",
+   "playerName": "Tyrese Haliburton",
+   "teamId": "11",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-28T00:45:00.000Z",
+   "note": "Injury/Illness - Left Hamstring Strain"
+  },
+  {
+   "playerId": "4592829",
+   "playerName": "Quenton Jackson",
+   "teamId": "11",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-28T00:45:00.000Z",
+   "note": "Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture)"
+  },
+  {
+   "playerId": "4396909",
+   "playerName": "Aaron Nesmith",
+   "teamId": "11",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-28T00:45:00.000Z",
+   "note": "Injury/Illness - Right Ankle Soreness"
+  },
+  {
+   "playerId": "4433076",
+   "playerName": "Ben Sheppard",
+   "teamId": "11",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-28T00:45:00.000Z",
+   "note": "Injury/Illness - Left Meniscus Tear"
+  },
+  {
+   "playerId": "3149673",
+   "playerName": "Pascal Siakam",
+   "teamId": "11",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-28T00:45:00.000Z",
+   "note": "Personal Reasons"
+  },
+  {
+   "playerId": "6580",
+   "playerName": "Bradley Beal",
+   "teamId": "12",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-28T01:45:00.000Z",
+   "note": "Injury/Illness - Right Knee Injury Management"
+  },
+  {
+   "playerId": "4396907",
+   "playerName": "Darius Garland",
+   "teamId": "12",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-28T01:45:00.000Z",
+   "note": "Injury/Illness - Left Ankle Sprain"
+  },
+  {
+   "playerId": "3913176",
+   "playerName": "Brandon Ingram",
+   "teamId": "12",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-28T01:45:00.000Z",
+   "note": "Injury/Illness - Right Foot / Heel Injury Management"
+  },
+  {
+   "playerId": "4432170",
+   "playerName": "Isaiah Jackson",
+   "teamId": "12",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-28T01:45:00.000Z",
+   "note": "Injury/Illness - Illness"
+  },
+  {
+   "playerId": "5075626",
+   "playerName": "Baba Miller",
+   "teamId": "12",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-28T01:45:00.000Z",
+   "note": "Injury/Illness - Right Foot"
+  },
+  {
+   "playerId": "4396818",
+   "playerName": "Jordan Miller",
+   "teamId": "12",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-28T01:45:00.000Z",
+   "note": "Injury/Illness - Left Rotator Cuff Surgery"
+  },
+  {
+   "playerId": "5113969",
+   "playerName": "Cameron Carr",
+   "teamId": "13",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-28T01:45:00.000Z",
+   "note": "Injury/Illness - Right Hip Contusion"
+  },
+  {
+   "playerId": "1966",
+   "playerName": "LeBron James",
+   "teamId": "20",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-28T01:45:00.000Z",
+   "note": "Injury/Illness - Low Back/Sciatica Management"
+  },
+  {
+   "playerId": "5105550",
+   "playerName": "GG Jackson",
+   "teamId": "29",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-28T01:45:00.000Z",
+   "note": "Injury/Illness - Left 5th Metatarsal Fracture"
+  },
+  {
+   "playerId": "4065733",
+   "playerName": "Ty Jerome",
+   "teamId": "29",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-28T01:45:00.000Z",
+   "note": "Injury/Illness - Right Hamstring Strain"
+  },
+  {
+   "playerId": "5231919",
+   "playerName": "Karim Lopez",
+   "teamId": "29",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-28T01:45:00.000Z",
+   "note": "Injury/Illness - Right Hamstring Strain"
+  },
+  {
+   "playerId": "4594326",
+   "playerName": "Kris Murray",
+   "teamId": "29",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-28T01:45:00.000Z",
+   "note": "Injury/Illness - Low Back Soreness"
+  },
+  {
+   "playerId": "4593016",
+   "playerName": "Quinten Post",
+   "teamId": "29",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-28T01:45:00.000Z",
+   "note": "Injury/Illness - Left Ankle Sprain"
+  }
+ ],
+ "rows": {
+  "905903cb978f25e3d19378be9f4d166a|3917376|pts|20.5|under": [
+   {
+    "playerId": "1966",
+    "playerName": "LeBron James",
+    "teamId": "20",
+    "from": "active",
+    "to": "out",
+    "status": "out",
+    "source": "official",
+    "sourceTime": "2026-12-28T01:45:00.000Z",
+    "note": "Injury/Illness - Low Back/Sciatica Management",
+    "kind": "teammate"
+   }
+  ],
+  "905903cb978f25e3d19378be9f4d166a|3917376|reb|4.5|under": [
+   {
+    "playerId": "1966",
+    "playerName": "LeBron James",
+    "teamId": "20",
+    "from": "active",
+    "to": "out",
+    "status": "out",
+    "source": "official",
+    "sourceTime": "2026-12-28T01:45:00.000Z",
+    "note": "Injury/Illness - Low Back/Sciatica Management",
+    "kind": "teammate"
+   }
+  ],
+  "905903cb978f25e3d19378be9f4d166a|5124612|pts|13.5|under": [
+   {
+    "playerId": "1966",
+    "playerName": "LeBron James",
+    "teamId": "20",
+    "from": "active",
+    "to": "out",
+    "status": "out",
+    "source": "official",
+    "sourceTime": "2026-12-28T01:45:00.000Z",
+    "note": "Injury/Illness - Low Back/Sciatica Management",
+    "kind": "teammate"
+   }
+  ],
+  "905903cb978f25e3d19378be9f4d166a|3917376|ast|3.5|under": [
+   {
+    "playerId": "1966",
+    "playerName": "LeBron James",
+    "teamId": "20",
+    "from": "active",
+    "to": "out",
+    "status": "out",
+    "source": "official",
+    "sourceTime": "2026-12-28T01:45:00.000Z",
+    "note": "Injury/Illness - Low Back/Sciatica Management",
+    "kind": "teammate"
+   }
+  ],
+  "905903cb978f25e3d19378be9f4d166a|1966|pts|17.5|over": [
+   {
+    "playerId": "1966",
+    "playerName": "LeBron James",
+    "teamId": "20",
+    "from": "active",
+    "to": "out",
+    "status": "out",
+    "source": "official",
+    "sourceTime": "2026-12-28T01:45:00.000Z",
+    "note": "Injury/Illness - Low Back/Sciatica Management",
+    "kind": "player"
+   }
+  ],
+  "905903cb978f25e3d19378be9f4d166a|4431678|pts|25.5|under": [
+   {
+    "playerId": "1966",
+    "playerName": "LeBron James",
+    "teamId": "20",
+    "from": "active",
+    "to": "out",
+    "status": "out",
+    "source": "official",
+    "sourceTime": "2026-12-28T01:45:00.000Z",
+    "note": "Injury/Illness - Low Back/Sciatica Management",
+    "kind": "teammate"
+   }
+  ]
+ },
+ "update": null
+}

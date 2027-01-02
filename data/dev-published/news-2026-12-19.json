@@ -1,0 +1,166 @@
+{
+ "checkedAt": "2026-12-20T05:03:28.428Z",
+ "officialReport": {
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_45PM.pdf",
+  "timeUtc": "2026-12-20T01:45:00.000Z"
+ },
+ "espnNotesAfterPublish": 10,
+ "changes": [
+  {
+   "playerId": "5105555",
+   "playerName": "Tobe Awaka",
+   "teamId": "4",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-20T00:45:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "5242496",
+   "playerName": "Noa Essengue",
+   "teamId": "4",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-20T00:45:00.000Z",
+   "note": "Injury/Illness - Left Pelvic Contusion"
+  },
+  {
+   "playerId": "4397689",
+   "playerName": "Drew Peterson",
+   "teamId": "4",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-20T00:45:00.000Z",
+   "note": "G League - On Assignment"
+  },
+  {
+   "playerId": "4898010",
+   "playerName": "Jaylin Sellers",
+   "teamId": "4",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-20T00:45:00.000Z",
+   "note": "G League - On Assignment"
+  },
+  {
+   "playerId": "4397189",
+   "playerName": "Jalen Smith",
+   "teamId": "4",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-20T00:45:00.000Z",
+   "note": "Injury/Illness - Left Calf Tightness / Soreness"
+  },
+  {
+   "playerId": "5095151",
+   "playerName": "Caleb Wilson",
+   "teamId": "4",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-20T00:45:00.000Z",
+   "note": "Injury/Illness - Right Metacarpal Fracture"
+  },
+  {
+   "playerId": "5279129",
+   "playerName": "Sergio de Larrea",
+   "teamId": "6",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-20T00:45:00.000Z",
+   "note": "Injury/Illness - Right Knee Sprain"
+  },
+  {
+   "playerId": "5106040",
+   "playerName": "Tobi Lawal",
+   "teamId": "6",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-20T00:45:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "4433607",
+   "playerName": "DaRon Holmes II",
+   "teamId": "7",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-20T01:45:00.000Z",
+   "note": "G League - On Assignment"
+  },
+  {
+   "playerId": "4565698",
+   "playerName": "Bryce Hopkins",
+   "teamId": "7",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-20T01:45:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "3945274",
+   "playerName": "Luka Doncic",
+   "teamId": "13",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-20T01:45:00.000Z",
+   "note": "Injury/Illness - Right Calf Contusion"
+  },
+  {
+   "playerId": "4683774",
+   "playerName": "Bronny James",
+   "teamId": "13",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-20T01:45:00.000Z",
+   "note": "Injury/Illness - Illness"
+  },
+  {
+   "playerId": "5060631",
+   "playerName": "Adou Thiero",
+   "teamId": "13",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-20T01:45:00.000Z",
+   "note": "Injury/Illness - Left Orbital Contusion"
+  },
+  {
+   "playerId": "3907498",
+   "playerName": "Matisse Thybulle",
+   "teamId": "13",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-20T01:45:00.000Z",
+   "note": "Injury/Illness - Right Knee Contusion / Bone Bruise"
+  }
+ ],
+ "rows": {},
+ "update": null
+}

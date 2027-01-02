@@ -1,0 +1,165 @@
+{
+ "checkedAt": "2026-12-14T06:23:50.660Z",
+ "officialReport": {
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_08_45PM.pdf",
+  "timeUtc": "2026-12-14T01:45:00.000Z"
+ },
+ "espnNotesAfterPublish": 7,
+ "changes": [
+  {
+   "playerId": "4251",
+   "playerName": "Paul George",
+   "teamId": "2",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-13T19:45:00.000Z",
+   "note": "Rest"
+  },
+  {
+   "playerId": "4397424",
+   "playerName": "Neemias Queta",
+   "teamId": "2",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-13T19:45:00.000Z",
+   "note": "Rest"
+  },
+  {
+   "playerId": "4683634",
+   "playerName": "Bennedict Mathurin",
+   "teamId": "3",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-14T01:45:00.000Z",
+   "note": "Injury/Illness - Left Plantar Fasciitis"
+  },
+  {
+   "playerId": "4997538",
+   "playerName": "Karlo Matkovic",
+   "teamId": "3",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-14T01:45:00.000Z",
+   "note": "Injury/Illness - Left Achilles Tendinitis"
+  },
+  {
+   "playerId": "4396993",
+   "playerName": "Tyrese Haliburton",
+   "teamId": "11",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-13T21:45:00.000Z",
+   "note": "Injury/Illness - Right Calf Tightness / Soreness"
+  },
+  {
+   "playerId": "4594327",
+   "playerName": "Keegan Murray",
+   "teamId": "23",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-14T01:45:00.000Z",
+   "note": "Injury/Illness - Left Ankle Injury Management"
+  },
+  {
+   "playerId": "5105337",
+   "playerName": "Maliq Brown",
+   "teamId": "24",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-13T23:45:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "5037871",
+   "playerName": "Dylan Harper",
+   "teamId": "24",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-13T23:45:00.000Z",
+   "note": "Injury/Illness - Right Ankle Soreness"
+  },
+  {
+   "playerId": "4222252",
+   "playerName": "Isaiah Hartenstein",
+   "teamId": "25",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-13T20:15:00.000Z",
+   "note": "Injury/Illness - Low Back Spasms"
+  },
+  {
+   "playerId": "5093267",
+   "playerName": "Collin Murray-Boyles",
+   "teamId": "28",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-13T20:15:00.000Z",
+   "note": "Injury/Illness - Left Shin / Tibia Contusion"
+  }
+ ],
+ "rows": {
+  "61b7d7b7751ca34c201d398804342eea|5174983|reb|9.5|under": [
+   {
+    "playerId": "4222252",
+    "playerName": "Isaiah Hartenstein",
+    "teamId": "25",
+    "from": "active",
+    "to": "out",
+    "status": "out",
+    "source": "official",
+    "sourceTime": "2026-12-13T20:15:00.000Z",
+    "note": "Injury/Illness - Low Back Spasms",
+    "kind": "teammate"
+   }
+  ],
+  "61b7d7b7751ca34c201d398804342eea|5174983|pts|11.5|under": [
+   {
+    "playerId": "4222252",
+    "playerName": "Isaiah Hartenstein",
+    "teamId": "25",
+    "from": "active",
+    "to": "out",
+    "status": "out",
+    "source": "official",
+    "sourceTime": "2026-12-13T20:15:00.000Z",
+    "note": "Injury/Illness - Low Back Spasms",
+    "kind": "teammate"
+   }
+  ],
+  "61b7d7b7751ca34c201d398804342eea|4683778|pts|13.5|over": [
+   {
+    "playerId": "4222252",
+    "playerName": "Isaiah Hartenstein",
+    "teamId": "25",
+    "from": "active",
+    "to": "out",
+    "status": "out",
+    "source": "official",
+    "sourceTime": "2026-12-13T20:15:00.000Z",
+    "note": "Injury/Illness - Low Back Spasms",
+    "kind": "teammate"
+   }
+  ]
+ },
+ "update": null
+}

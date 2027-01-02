@@ -1,0 +1,144 @@
+{
+ "checkedAt": "2026-12-21T05:42:49.026Z",
+ "officialReport": {
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_09_45PM.pdf",
+  "timeUtc": "2026-12-21T02:45:00.000Z"
+ },
+ "espnNotesAfterPublish": 14,
+ "changes": [
+  {
+   "playerId": "4397424",
+   "playerName": "Neemias Queta",
+   "teamId": "2",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-21T00:45:00.000Z",
+   "note": "Injury/Illness - Right Knee Contusion / Bone Bruise"
+  },
+  {
+   "playerId": "4431675",
+   "playerName": "Trendon Watford",
+   "teamId": "3",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-20T23:45:00.000Z",
+   "note": "Injury/Illness - Right Ankle Sprain"
+  },
+  {
+   "playerId": "6589",
+   "playerName": "Draymond Green",
+   "teamId": "9",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-21T00:45:00.000Z",
+   "note": "Injury/Illness - Left Abdominal Injury Management"
+  },
+  {
+   "playerId": "4066436",
+   "playerName": "De'Anthony Melton",
+   "teamId": "9",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-21T00:45:00.000Z",
+   "note": "Injury/Illness - Left Knee Injury Management"
+  },
+  {
+   "playerId": "5105854",
+   "playerName": "Braden Smith",
+   "teamId": "11",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-21T02:45:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "5108024",
+   "playerName": "Yanic Konan Niederhauser",
+   "teamId": "12",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-21T02:45:00.000Z",
+   "note": "Injury/Illness - Right Toe Injury Management"
+  },
+  {
+   "playerId": "3059319",
+   "playerName": "Andrew Wiggins",
+   "teamId": "14",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-20T22:45:00.000Z",
+   "note": "Injury/Illness - Bilateral Back Spasms"
+  },
+  {
+   "playerId": "4395725",
+   "playerName": "Tyler Herro",
+   "teamId": "15",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-21T00:45:00.000Z",
+   "note": "Injury/Illness - Lumbar Spine Spasm"
+  },
+  {
+   "playerId": "4431695",
+   "playerName": "Drew Timme",
+   "teamId": "21",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-20T20:45:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "4432823",
+   "playerName": "Jaylin Williams",
+   "teamId": "25",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-20T23:45:00.000Z",
+   "note": "Injury/Illness - Low Back Spasms"
+  },
+  {
+   "playerId": "5238230",
+   "playerName": "Tre Johnson",
+   "teamId": "27",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-20T19:45:00.000Z",
+   "note": "Injury/Illness - Right Knee Contusion / Bone Bruise"
+  },
+  {
+   "playerId": "3134908",
+   "playerName": "Jakob Poeltl",
+   "teamId": "28",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-20T20:15:00.000Z",
+   "note": "Injury/Illness - Right Oblique Strain"
+  }
+ ],
+ "rows": {},
+ "update": null
+}

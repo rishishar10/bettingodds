@@ -1,0 +1,4425 @@
+{
+ "boardDate": "2026-12-27",
+ "publishedAt": "2026-12-27T19:01:25.313Z",
+ "buildTimeUtc": "2026-12-27T19:01:22.043Z",
+ "modelVersion": "heuristic-v2",
+ "label": "disagreement only, no demonstrated edge",
+ "shrunk": true,
+ "SHRINK": 0.9485,
+ "ruleHash": null,
+ "evMin": 0.08,
+ "injury": {
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_01_30PM.pdf",
+  "timeUtc": "2026-12-27T18:30:00.000Z",
+  "teamsUnresolved": [
+   "atlanta hawks",
+   "indiana pacers",
+   "los angeles clippers",
+   "memphis grizzlies"
+  ]
+ },
+ "games": [
+  {
+   "gameId": "401910195",
+   "tipUtc": "2026-12-27T20:30:00.000Z",
+   "home": "HOU",
+   "away": "OKC",
+   "hasOdds": true,
+   "eventId": "1d08c42d1c7e9e05aa7999caa59e843d"
+  },
+  {
+   "gameId": "401910196",
+   "tipUtc": "2026-12-27T23:00:00.000Z",
+   "home": "CLE",
+   "away": "WSH",
+   "hasOdds": true,
+   "eventId": "c5c7e995033853dc33d3f59eec77f0d5"
+  },
+  {
+   "gameId": "401910197",
+   "tipUtc": "2026-12-27T23:00:00.000Z",
+   "home": "MIA",
+   "away": "CHA",
+   "hasOdds": true,
+   "eventId": "6096ed1bf26268622d4bc6f3da0f0c7d"
+  },
+  {
+   "gameId": "401910198",
+   "tipUtc": "2026-12-27T23:00:00.000Z",
+   "home": "NY",
+   "away": "BKN",
+   "hasOdds": true,
+   "eventId": "0bc6f06ce733090aebc162502efa0d7d"
+  },
+  {
+   "gameId": "401910199",
+   "tipUtc": "2026-12-27T23:00:00.000Z",
+   "home": "ORL",
+   "away": "MIL",
+   "hasOdds": true,
+   "eventId": "5629844b64f516e3ac845e724ab277ff"
+  },
+  {
+   "gameId": "401910200",
+   "tipUtc": "2026-12-27T23:00:00.000Z",
+   "home": "SAC",
+   "away": "UTAH",
+   "hasOdds": true,
+   "eventId": "c9278850beae8cad061017701480f1cd"
+  },
+  {
+   "gameId": "401910201",
+   "tipUtc": "2026-12-28T00:00:00.000Z",
+   "home": "DET",
+   "away": "POR",
+   "hasOdds": true,
+   "eventId": "c15b99332759d26013dbcfb249f371cb"
+  },
+  {
+   "gameId": "401910202",
+   "tipUtc": "2026-12-28T00:00:00.000Z",
+   "home": "SA",
+   "away": "ATL",
+   "hasOdds": true,
+   "eventId": "f6dae664b09deb354075b57032fdf18c"
+  },
+  {
+   "gameId": "401910203",
+   "tipUtc": "2026-12-28T01:00:00.000Z",
+   "home": "DEN",
+   "away": "IND",
+   "hasOdds": true,
+   "eventId": "169054107e05e46cd457492d878e90fe"
+  },
+  {
+   "gameId": "401910204",
+   "tipUtc": "2026-12-28T01:30:00.000Z",
+   "home": "GS",
+   "away": "MIN",
+   "hasOdds": true,
+   "eventId": "0c4be7559b2ad55500930c8d4fb66a9f"
+  },
+  {
+   "gameId": "401910205",
+   "tipUtc": "2026-12-28T02:00:00.000Z",
+   "home": "LAC",
+   "away": "PHI",
+   "hasOdds": true,
+   "eventId": "905903cb978f25e3d19378be9f4d166a"
+  },
+  {
+   "gameId": "401910206",
+   "tipUtc": "2026-12-28T02:00:00.000Z",
+   "home": "LAL",
+   "away": "MEM",
+   "hasOdds": true,
+   "eventId": "63b6ce78d173fb2b424ca34daf663502"
+  }
+ ],
+ "teams": {
+  "1": "ATL",
+  "5": "CLE",
+  "7": "DEN",
+  "8": "DET",
+  "9": "GS",
+  "10": "HOU",
+  "11": "IND",
+  "12": "LAC",
+  "13": "LAL",
+  "14": "MIA",
+  "15": "MIL",
+  "16": "MIN",
+  "17": "BKN",
+  "18": "NY",
+  "19": "ORL",
+  "20": "PHI",
+  "22": "POR",
+  "23": "SAC",
+  "24": "SA",
+  "25": "OKC",
+  "26": "UTAH",
+  "27": "WSH",
+  "29": "MEM",
+  "30": "CHA"
+ },
+ "rows": [
+  {
+   "key": "63b6ce78d173fb2b424ca34daf663502|4397014|pts|17.5|under",
+   "playerId": "4397014",
+   "playerName": "Quentin Grimes",
+   "teamId": "13",
+   "opponentId": "29",
+   "stat": "pts",
+   "line": 17.5,
+   "side": "under",
+   "book": "fanduel",
+   "decimal": 1.98,
+   "american": -102,
+   "sourceUpdatedAt": "2026-12-27T19:00:33Z",
+   "ev": 0.3891820129027975,
+   "pWinFinal": 0.7016070772236351,
+   "pWinRaw": 0.712553586951645,
+   "pPush": 0,
+   "breakEven": 0.5050505050505051,
+   "mean": 13.775019295094792,
+   "expMinutes": 31.363099999999996,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 6,
+   "matchedGameIds": [
+    "401909099",
+    "401910148",
+    "401910114",
+    "401937115",
+    "401909946",
+    "401909892"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.49180324359515937,
+    "plusMinutes": 0.2886546394693055,
+    "wideVariance": 0.3833661768269272,
+    "failing": [],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "no_market",
+    "fanduel": "best",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "169054107e05e46cd457492d878e90fe|4431767|pts|11.5|under",
+   "playerId": "4431767",
+   "playerName": "Christian Braun",
+   "teamId": "7",
+   "opponentId": "11",
+   "stat": "pts",
+   "line": 11.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 2.01,
+   "american": 101,
+   "sourceUpdatedAt": "2026-12-27T19:00:06Z",
+   "ev": 0.3887986575315133,
+   "pWinFinal": 0.6909446057370714,
+   "pWinRaw": 0.7013121831703442,
+   "pPush": 0,
+   "breakEven": 0.49751243781094534,
+   "mean": 9.181313199258504,
+   "expMinutes": 26.6,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 5,
+   "matchedGameIds": [
+    "401909101",
+    "401910184",
+    "401910168",
+    "401910148",
+    "401910132"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.5067004790043174,
+    "plusMinutes": 0.2669420673363281,
+    "wideVariance": 0.38812094265812647,
+    "failing": [],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "no_market",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "169054107e05e46cd457492d878e90fe|3138196|pts|13.5|under",
+   "playerId": "3138196",
+   "playerName": "Cameron Johnson",
+   "teamId": "7",
+   "opponentId": "11",
+   "stat": "pts",
+   "line": 13.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 2,
+   "american": 100,
+   "sourceUpdatedAt": "2026-12-27T19:00:06Z",
+   "ev": 0.3338954057607584,
+   "pWinFinal": 0.6669477028803792,
+   "pWinRaw": 0.6760123383029828,
+   "pPush": 0,
+   "breakEven": 0.5,
+   "mean": 11.39292045548924,
+   "expMinutes": 26.247400000000003,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 6,
+   "matchedGameIds": [
+    "401909101",
+    "401910184",
+    "401910168",
+    "401910148",
+    "401910132",
+    "401910062"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.5014505169369778,
+    "plusMinutes": 0.14940041684226113,
+    "wideVariance": 0.32353565673055273,
+    "failing": [],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "no_market",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "63b6ce78d173fb2b424ca34daf663502|4066457|pts|28.5|under",
+   "playerId": "4066457",
+   "playerName": "Austin Reaves",
+   "teamId": "13",
+   "opponentId": "29",
+   "stat": "pts",
+   "line": 28.5,
+   "side": "under",
+   "book": "betmgm",
+   "decimal": 1.83,
+   "american": -120,
+   "sourceUpdatedAt": "2026-12-27T18:57:38Z",
+   "ev": 0.3328676375301398,
+   "pWinFinal": 0.7283429713279452,
+   "pWinRaw": 0.7407411400400056,
+   "pPush": 0,
+   "breakEven": 0.5464480874316939,
+   "mean": 23.641366780765004,
+   "expMinutes": 34.56185,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 6,
+   "matchedGameIds": [
+    "401909099",
+    "401910148",
+    "401910114",
+    "401937115",
+    "401909946",
+    "401909892"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.5015798081393332,
+    "plusMinutes": 0.1404393253383167,
+    "wideVariance": 0.2854719292719956,
+    "failing": [],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "lower_price",
+    "betmgm": "best"
+   }
+  },
+  {
+   "key": "905903cb978f25e3d19378be9f4d166a|3917376|pts|20.5|under",
+   "playerId": "3917376",
+   "playerName": "Jaylen Brown",
+   "teamId": "20",
+   "opponentId": "12",
+   "stat": "pts",
+   "line": 20.5,
+   "side": "under",
+   "book": "betmgm",
+   "decimal": 1.87,
+   "american": -115,
+   "sourceUpdatedAt": "2026-12-27T19:00:38Z",
+   "ev": 0.31167042727227434,
+   "pWinFinal": 0.7014280359744782,
+   "pWinRaw": 0.7123648244327656,
+   "pPush": 0,
+   "breakEven": 0.53475935828877,
+   "mean": 16.57101917121232,
+   "expMinutes": 27.852737499999996,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 8,
+   "matchedGameIds": [
+    "401909099",
+    "401910179",
+    "401910159",
+    "401909317",
+    "401910037",
+    "401909985",
+    "401909897",
+    "401909866"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.44562625856042415,
+    "plusMinutes": 0.16333598352170742,
+    "wideVariance": 0.2907717773299322,
+    "failing": [],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "lower_price",
+    "betmgm": "best"
+   }
+  },
+  {
+   "key": "905903cb978f25e3d19378be9f4d166a|3917376|reb|4.5|under",
+   "playerId": "3917376",
+   "playerName": "Jaylen Brown",
+   "teamId": "20",
+   "opponentId": "12",
+   "stat": "reb",
+   "line": 4.5,
+   "side": "under",
+   "book": "betmgm",
+   "decimal": 2.1,
+   "american": 110,
+   "sourceUpdatedAt": "2026-12-27T19:00:38Z",
+   "ev": 0.3047541711615852,
+   "pWinFinal": 0.6213115100769453,
+   "pWinRaw": 0.6278982710352613,
+   "pPush": 0,
+   "breakEven": 0.47619047619047616,
+   "mean": 4.000413007885286,
+   "expMinutes": 27.852737499999996,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 8,
+   "matchedGameIds": [
+    "401909099",
+    "401910179",
+    "401910159",
+    "401909317",
+    "401910037",
+    "401909985",
+    "401909897",
+    "401909866"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.44051171755038054,
+    "plusMinutes": 0.170406799884825,
+    "wideVariance": 0.32370054222534783,
+    "failing": [],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "no_market",
+    "fanduel": "no_market",
+    "betmgm": "best"
+   }
+  },
+  {
+   "key": "63b6ce78d173fb2b424ca34daf663502|4066457|ast|6.5|under",
+   "playerId": "4066457",
+   "playerName": "Austin Reaves",
+   "teamId": "13",
+   "opponentId": "29",
+   "stat": "ast",
+   "line": 6.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 1.77,
+   "american": -130,
+   "sourceUpdatedAt": "2026-12-27T19:00:56Z",
+   "ev": 0.2984487366482661,
+   "pWinFinal": 0.7335868568634272,
+   "pWinRaw": 0.7462697489335026,
+   "pPush": 0,
+   "breakEven": 0.5649717514124294,
+   "mean": 5.028988937966501,
+   "expMinutes": 34.56185,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 6,
+   "matchedGameIds": [
+    "401909099",
+    "401910148",
+    "401910114",
+    "401937115",
+    "401909946",
+    "401909892"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.40167749717408285,
+    "plusMinutes": 0.18761182516523445,
+    "wideVariance": 0.2759856900825284,
+    "failing": [],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "c9278850beae8cad061017701480f1cd|4898371|reb|4.5|under",
+   "playerId": "4898371",
+   "playerName": "Maxime Raynaud",
+   "teamId": "23",
+   "opponentId": "26",
+   "stat": "reb",
+   "line": 4.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 2.15,
+   "american": 115,
+   "sourceUpdatedAt": "2026-12-27T19:01:17Z",
+   "ev": 0.2916897017189023,
+   "pWinFinal": 0.6007859077762336,
+   "pWinRaw": 0.6062582053518542,
+   "pPush": 0,
+   "breakEven": 0.46511627906976744,
+   "mean": 4.139644471196804,
+   "expMinutes": 15.874699999999999,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool",
+    "dispersion_floor"
+   ],
+   "matchedGames": 5,
+   "matchedGameIds": [
+    "401910185",
+    "401910161",
+    "401910153",
+    "401910143",
+    "401910103"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.5379590549739542,
+    "plusMinutes": 0.03854377161140976,
+    "wideVariance": 0.31854021953464784,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "169054107e05e46cd457492d878e90fe|3112335|reb|10.5|under",
+   "playerId": "3112335",
+   "playerName": "Nikola Jokic",
+   "teamId": "7",
+   "opponentId": "11",
+   "stat": "reb",
+   "line": 10.5,
+   "side": "under",
+   "book": "betmgm",
+   "decimal": 2.15,
+   "american": 115,
+   "sourceUpdatedAt": "2026-12-27T19:01:18Z",
+   "ev": 0.28102660675036184,
+   "pWinFinal": 0.5958263287210985,
+   "pWinRaw": 0.6010293397164982,
+   "pPush": 0,
+   "breakEven": 0.46511627906976744,
+   "mean": 9.731071081152393,
+   "expMinutes": 34.31205,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 7,
+   "matchedGameIds": [
+    "401909101",
+    "401910184",
+    "401910168",
+    "401910148",
+    "401910132",
+    "401910062",
+    "401811052"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.4663988027329993,
+    "plusMinutes": 0.09609036215876454,
+    "wideVariance": 0.286512754883953,
+    "failing": [],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "no_market",
+    "fanduel": "no_market",
+    "betmgm": "best"
+   }
+  },
+  {
+   "key": "c15b99332759d26013dbcfb249f371cb|4431736|pts|12.5|over",
+   "playerId": "4431736",
+   "playerName": "Toumani Camara",
+   "teamId": "22",
+   "opponentId": "8",
+   "stat": "pts",
+   "line": 12.5,
+   "side": "over",
+   "book": "fanduel",
+   "decimal": 1.76,
+   "american": -132,
+   "sourceUpdatedAt": "2026-12-27T19:00:15Z",
+   "ev": 0.28063933311764566,
+   "pWinFinal": 0.727635984725935,
+   "pWinRaw": 0.7399957667115815,
+   "pPush": 0,
+   "breakEven": 0.5681818181818182,
+   "mean": 17.658193715186357,
+   "expMinutes": 36.095774999999996,
+   "flags": [],
+   "matchedGames": 15,
+   "matchedGameIds": [
+    "401910187",
+    "401910175",
+    "401910162",
+    "401910145",
+    "401910089",
+    "401910074",
+    "401910058",
+    "401909336",
+    "401811016",
+    "401811002",
+    "401810973",
+    "401810959",
+    "401810942",
+    "401810900",
+    "401810887"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.17988796517578887,
+    "plusMinutes": 0.3604204708310258,
+    "wideVariance": 0.17064756045040885,
+    "failing": [],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "no_market",
+    "fanduel": "best",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "169054107e05e46cd457492d878e90fe|3112335|pts|24.5|under",
+   "playerId": "3112335",
+   "playerName": "Nikola Jokic",
+   "teamId": "7",
+   "opponentId": "11",
+   "stat": "pts",
+   "line": 24.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 1.94,
+   "american": -106,
+   "sourceUpdatedAt": "2026-12-27T19:00:06Z",
+   "ev": 0.27877503292156536,
+   "pWinFinal": 0.6591623881038997,
+   "pWinRaw": 0.6678043100726407,
+   "pPush": 0,
+   "breakEven": 0.5154639175257733,
+   "mean": 21.33775688723758,
+   "expMinutes": 34.31205,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 7,
+   "matchedGameIds": [
+    "401909101",
+    "401910184",
+    "401910168",
+    "401910148",
+    "401910132",
+    "401910062",
+    "401811052"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.4621456989116045,
+    "plusMinutes": 0.0831528341831358,
+    "wideVariance": 0.25860652958147035,
+    "failing": [],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "1d08c42d1c7e9e05aa7999caa59e843d|2990992|reb|2.5|over",
+   "playerId": "2990992",
+   "playerName": "Marcus Smart",
+   "teamId": "10",
+   "opponentId": "25",
+   "stat": "reb",
+   "line": 2.5,
+   "side": "over",
+   "book": "draftkings",
+   "decimal": 2.36,
+   "american": 136,
+   "sourceUpdatedAt": "2026-12-27T19:01:15Z",
+   "ev": 0.2744007499380329,
+   "pWinFinal": 0.540000317770353,
+   "pWinRaw": 0.5421721853140253,
+   "pPush": 0,
+   "breakEven": 0.42372881355932207,
+   "mean": 2.895551925365421,
+   "expMinutes": 24.097375,
+   "flags": [
+    "dispersion_floor"
+   ],
+   "matchedGames": 24,
+   "matchedGameIds": [
+    "401910179",
+    "401910150",
+    "401910140",
+    "401910128",
+    "401910111",
+    "401910101",
+    "401937117",
+    "401937096",
+    "401910072",
+    "401910064",
+    "401910050",
+    "401909323",
+    "401910043",
+    "401909312",
+    "401910008",
+    "401909974",
+    "401909957",
+    "401909943",
+    "401909930",
+    "401909916",
+    "401909902",
+    "401909283",
+    "401909096",
+    "401909840"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.08725231772649156,
+    "plusMinutes": 0.4432350803888684,
+    "wideVariance": 0.19321264644104574,
+    "failing": [],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "63b6ce78d173fb2b424ca34daf663502|4277811|pts|12.5|under",
+   "playerId": "4277811",
+   "playerName": "Collin Sexton",
+   "teamId": "13",
+   "opponentId": "29",
+   "stat": "pts",
+   "line": 12.5,
+   "side": "under",
+   "book": "fanduel",
+   "decimal": 1.88,
+   "american": -114,
+   "sourceUpdatedAt": "2026-12-27T19:00:33Z",
+   "ev": 0.2568468874453488,
+   "pWinFinal": 0.6685355784283771,
+   "pWinRaw": 0.6776864295502131,
+   "pPush": 0,
+   "breakEven": 0.5319148936170213,
+   "mean": 10.595224652791302,
+   "expMinutes": 18.494,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 6,
+   "matchedGameIds": [
+    "401909099",
+    "401910148",
+    "401910114",
+    "401937115",
+    "401909946",
+    "401909892"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.5122116777398764,
+    "plusMinutes": -0.02147461457769917,
+    "wideVariance": 0.24056047676010306,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "best",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "0bc6f06ce733090aebc162502efa0d7d|4432194|ast|3.5|over",
+   "playerId": "4432194",
+   "playerName": "Day'Ron Sharpe",
+   "teamId": "17",
+   "opponentId": "18",
+   "stat": "ast",
+   "line": 3.5,
+   "side": "over",
+   "book": "draftkings",
+   "decimal": 2.27,
+   "american": 127,
+   "sourceUpdatedAt": "2026-12-27T19:00:38Z",
+   "ev": 0.2548461190986574,
+   "pWinFinal": 0.5527956471800253,
+   "pWinRaw": 0.5556622532209017,
+   "pPush": 0,
+   "breakEven": 0.44052863436123346,
+   "mean": 4.123769074924472,
+   "expMinutes": 28.349400000000003,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 7,
+   "matchedGameIds": [
+    "401910137",
+    "401910122",
+    "401910105",
+    "401910098",
+    "401909983",
+    "401810458",
+    "401810404"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.09796100936376395,
+    "plusMinutes": 0.3944111594383384,
+    "wideVariance": 0.1855781177230159,
+    "failing": [],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "no_market",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "c15b99332759d26013dbcfb249f371cb|3157465|ast|2.5|under",
+   "playerId": "3157465",
+   "playerName": "Duncan Robinson",
+   "teamId": "8",
+   "opponentId": "22",
+   "stat": "ast",
+   "line": 2.5,
+   "side": "under",
+   "book": "betmgm",
+   "decimal": 1.87,
+   "american": -115,
+   "sourceUpdatedAt": "2026-12-27T19:00:54Z",
+   "ev": 0.23323460673748542,
+   "pWinFinal": 0.6594837469184414,
+   "pWinRaw": 0.6681431174680457,
+   "pPush": 0,
+   "breakEven": 0.53475935828877,
+   "mean": 2.020910971961444,
+   "expMinutes": 28.94095,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool",
+    "dispersion_floor",
+    "minutes_prior_season"
+   ],
+   "matchedGames": 5,
+   "matchedGameIds": [
+    "401910192",
+    "401810399",
+    "401810372",
+    "401809783",
+    "401810069"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.3320392808906004,
+    "plusMinutes": 0.13492693966150138,
+    "wideVariance": 0.23960140858737844,
+    "failing": [],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "lower_price",
+    "betmgm": "best"
+   }
+  },
+  {
+   "key": "169054107e05e46cd457492d878e90fe|4431767|reb|4.5|under",
+   "playerId": "4431767",
+   "playerName": "Christian Braun",
+   "teamId": "7",
+   "opponentId": "11",
+   "stat": "reb",
+   "line": 4.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 1.72,
+   "american": -139,
+   "sourceUpdatedAt": "2026-12-27T19:00:06Z",
+   "ev": 0.224125834355682,
+   "pWinFinal": 0.7117010664858616,
+   "pWinRaw": 0.7231956420515145,
+   "pPush": 0,
+   "breakEven": 0.5813953488372093,
+   "mean": 3.430472223978843,
+   "expMinutes": 26.6,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool",
+    "dispersion_floor"
+   ],
+   "matchedGames": 5,
+   "matchedGameIds": [
+    "401909101",
+    "401910184",
+    "401910168",
+    "401910148",
+    "401910132"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.32590244365614196,
+    "plusMinutes": 0.1154139696082187,
+    "wideVariance": 0.2104944277092532,
+    "failing": [],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "6096ed1bf26268622d4bc6f3da0f0c7d|6475|ast|1.5|over",
+   "playerId": "6475",
+   "playerName": "Klay Thompson",
+   "teamId": "14",
+   "opponentId": "30",
+   "stat": "ast",
+   "line": 1.5,
+   "side": "over",
+   "book": "draftkings",
+   "decimal": 2.14,
+   "american": 114,
+   "sourceUpdatedAt": "2026-12-27T19:00:43Z",
+   "ev": 0.21869369771629177,
+   "pWinFinal": 0.5694830363160241,
+   "pWinRaw": 0.573255705130231,
+   "pPush": 0,
+   "breakEven": 0.4672897196261682,
+   "mean": 2.0221415873531248,
+   "expMinutes": 24.988349999999997,
+   "flags": [],
+   "matchedGames": 30,
+   "matchedGameIds": [
+    "401909098",
+    "401910177",
+    "401910163",
+    "401910153",
+    "401910134",
+    "401910125",
+    "401910108",
+    "401910094",
+    "401937111",
+    "401937103",
+    "401910086",
+    "401910070",
+    "401910054",
+    "401909326",
+    "401909317",
+    "401910030",
+    "401910009",
+    "401909998",
+    "401909982",
+    "401909963",
+    "401909951",
+    "401909937",
+    "401909935",
+    "401909921",
+    "401909282",
+    "401909881",
+    "401909871",
+    "401909853",
+    "401909847",
+    "401909091"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.09035010732122783,
+    "plusMinutes": 0.3324380332656113,
+    "wideVariance": 0.14173851462576226,
+    "failing": [],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "no_market",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "c15b99332759d26013dbcfb249f371cb|3157465|pts|12.5|over",
+   "playerId": "3157465",
+   "playerName": "Duncan Robinson",
+   "teamId": "8",
+   "opponentId": "22",
+   "stat": "pts",
+   "line": 12.5,
+   "side": "over",
+   "book": "draftkings",
+   "decimal": 1.79,
+   "american": -127,
+   "sourceUpdatedAt": "2026-12-27T19:00:43Z",
+   "ev": 0.20579246348762426,
+   "pWinFinal": 0.6736270745740918,
+   "pWinRaw": 0.6830543748804342,
+   "pPush": 0,
+   "breakEven": 0.5586592178770949,
+   "mean": 15.111788138084336,
+   "expMinutes": 28.94095,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool",
+    "minutes_prior_season"
+   ],
+   "matchedGames": 5,
+   "matchedGameIds": [
+    "401910192",
+    "401810399",
+    "401810372",
+    "401809783",
+    "401810069"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.01964782126984299,
+    "plusMinutes": 0.3497260980040733,
+    "wideVariance": 0.10607975080235776,
+    "failing": [
+     "minutes_minus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "no_market",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "169054107e05e46cd457492d878e90fe|4432181|pts|12.5|under",
+   "playerId": "4432181",
+   "playerName": "Julian Strawther",
+   "teamId": "7",
+   "opponentId": "11",
+   "stat": "pts",
+   "line": 12.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 1.87,
+   "american": -115,
+   "sourceUpdatedAt": "2026-12-27T19:00:06Z",
+   "ev": 0.20092789016605728,
+   "pWinFinal": 0.6422074278962873,
+   "pWinRaw": 0.6499287589839613,
+   "pPush": 0,
+   "breakEven": 0.53475935828877,
+   "mean": 10.868881185887664,
+   "expMinutes": 19.372700000000002,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 7,
+   "matchedGameIds": [
+    "401909101",
+    "401910184",
+    "401910168",
+    "401910148",
+    "401910132",
+    "401910062",
+    "401811052"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.3762995012038892,
+    "plusMinutes": 0.009830315485569285,
+    "wideVariance": 0.2128841358825846,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "no_market",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "c15b99332759d26013dbcfb249f371cb|5107199|pts|15.5|under",
+   "playerId": "5107199",
+   "playerName": "Daniss Jenkins",
+   "teamId": "8",
+   "opponentId": "22",
+   "stat": "pts",
+   "line": 15.5,
+   "side": "under",
+   "book": "fanduel",
+   "decimal": 1.88,
+   "american": -114,
+   "sourceUpdatedAt": "2026-12-27T19:00:15Z",
+   "ev": 0.20002091460761884,
+   "pWinFinal": 0.6383089971317122,
+   "pWinRaw": 0.6458186580197283,
+   "pPush": 0,
+   "breakEven": 0.5319148936170213,
+   "mean": 13.578678189846498,
+   "expMinutes": 32.1253,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool",
+    "minutes_prior_season"
+   ],
+   "matchedGames": 6,
+   "matchedGameIds": [
+    "401910192",
+    "401810952",
+    "401810399",
+    "401810372",
+    "401809783",
+    "401810069"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.31698800728162235,
+    "plusMinutes": 0.08224236975946919,
+    "wideVariance": 0.2109045797237371,
+    "failing": [],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "best",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "c5c7e995033853dc33d3f59eec77f0d5|4066328|ast|1.5|over",
+   "playerId": "4066328",
+   "playerName": "Jarrett Allen",
+   "teamId": "5",
+   "opponentId": "27",
+   "stat": "ast",
+   "line": 1.5,
+   "side": "over",
+   "book": "draftkings",
+   "decimal": 2.02,
+   "american": 102,
+   "sourceUpdatedAt": "2026-12-27T19:01:17Z",
+   "ev": 0.19855533321876984,
+   "pWinFinal": 0.5933442243657276,
+   "pWinRaw": 0.598412466384531,
+   "pPush": 0,
+   "breakEven": 0.49504950495049505,
+   "mean": 2.0652443393800395,
+   "expMinutes": 27.263376923076923,
+   "flags": [
+    "dispersion_floor"
+   ],
+   "matchedGames": 18,
+   "matchedGameIds": [
+    "401910174",
+    "401910160",
+    "401910152",
+    "401910138",
+    "401910121",
+    "401910093",
+    "401909307",
+    "401910007",
+    "401909995",
+    "401909953",
+    "401909929",
+    "401909907",
+    "401909900",
+    "401810110",
+    "401810096",
+    "401810083",
+    "401810080",
+    "401810072"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.08091550519818325,
+    "plusMinutes": 0.30355601323245507,
+    "wideVariance": 0.13002728377246964,
+    "failing": [],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "no_market",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "6096ed1bf26268622d4bc6f3da0f0c7d|3064482|pts|7.5|under",
+   "playerId": "3064482",
+   "playerName": "Bobby Portis",
+   "teamId": "14",
+   "opponentId": "30",
+   "stat": "pts",
+   "line": 7.5,
+   "side": "under",
+   "book": "fanduel",
+   "decimal": 1.89,
+   "american": -112,
+   "sourceUpdatedAt": "2026-12-27T19:00:10Z",
+   "ev": 0.1979925496697953,
+   "pWinFinal": 0.6338584918887806,
+   "pWinRaw": 0.6411265069992417,
+   "pPush": 0,
+   "breakEven": 0.5291005291005292,
+   "mean": 6.5322791095522295,
+   "expMinutes": 17.7992,
+   "flags": [],
+   "matchedGames": 30,
+   "matchedGameIds": [
+    "401909098",
+    "401910177",
+    "401910163",
+    "401910153",
+    "401910134",
+    "401910125",
+    "401910108",
+    "401910094",
+    "401937111",
+    "401937103",
+    "401910086",
+    "401910070",
+    "401910054",
+    "401909326",
+    "401909317",
+    "401910030",
+    "401910009",
+    "401909998",
+    "401909982",
+    "401909298",
+    "401909963",
+    "401909951",
+    "401909937",
+    "401909935",
+    "401909921",
+    "401909282",
+    "401909881",
+    "401909871",
+    "401909853",
+    "401909847"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.41313607778992534,
+    "plusMinutes": -0.01708963930422358,
+    "wideVariance": 0.21021338622641905,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "best",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "63b6ce78d173fb2b424ca34daf663502|4433136|pts|11.5|under",
+   "playerId": "4433136",
+   "playerName": "Walker Kessler",
+   "teamId": "13",
+   "opponentId": "29",
+   "stat": "pts",
+   "line": 11.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 2,
+   "american": 100,
+   "sourceUpdatedAt": "2026-12-27T19:00:56Z",
+   "ev": 0.19723560114349814,
+   "pWinFinal": 0.5986178005717491,
+   "pWinRaw": 0.603972378040853,
+   "pPush": 0,
+   "breakEven": 0.5,
+   "mean": 10.559878965363405,
+   "expMinutes": 30.686349999999997,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 6,
+   "matchedGameIds": [
+    "401909099",
+    "401910148",
+    "401910114",
+    "401937115",
+    "401909946",
+    "401909892"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.3509839216970563,
+    "plusMinutes": 0.04892693100177414,
+    "wideVariance": 0.21977766719565794,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "c15b99332759d26013dbcfb249f371cb|4683678|pts|11.5|over",
+   "playerId": "4683678",
+   "playerName": "Scoot Henderson",
+   "teamId": "22",
+   "opponentId": "8",
+   "stat": "pts",
+   "line": 11.5,
+   "side": "over",
+   "book": "betmgm",
+   "decimal": 1.9,
+   "american": -111,
+   "sourceUpdatedAt": "2026-12-27T19:00:54Z",
+   "ev": 0.18003621660423463,
+   "pWinFinal": 0.6210716929495972,
+   "pWinRaw": 0.627645432735474,
+   "pPush": 0,
+   "breakEven": 0.5263157894736842,
+   "mean": 13.54270942212539,
+   "expMinutes": 29.793687499999997,
+   "flags": [],
+   "matchedGames": 15,
+   "matchedGameIds": [
+    "401910187",
+    "401910175",
+    "401910162",
+    "401910145",
+    "401910089",
+    "401910074",
+    "401910058",
+    "401909336",
+    "401811016",
+    "401811002",
+    "401810973",
+    "401810959",
+    "401810942",
+    "401810900",
+    "401810887"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.004688793158069804,
+    "plusMinutes": 0.3251021632729558,
+    "wideVariance": 0.08393207017462978,
+    "failing": [
+     "minutes_minus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "lower_price",
+    "betmgm": "best"
+   }
+  },
+  {
+   "key": "63b6ce78d173fb2b424ca34daf663502|4397014|reb|3.5|under",
+   "playerId": "4397014",
+   "playerName": "Quentin Grimes",
+   "teamId": "13",
+   "opponentId": "29",
+   "stat": "reb",
+   "line": 3.5,
+   "side": "under",
+   "book": "betmgm",
+   "decimal": 1.83,
+   "american": -120,
+   "sourceUpdatedAt": "2026-12-27T18:57:38Z",
+   "ev": 0.17779143789079466,
+   "pWinFinal": 0.6436018786288495,
+   "pWinRaw": 0.6513989231722188,
+   "pPush": 0,
+   "breakEven": 0.5464480874316939,
+   "mean": 2.964672169372295,
+   "expMinutes": 31.363099999999996,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 6,
+   "matchedGameIds": [
+    "401909099",
+    "401910148",
+    "401910114",
+    "401937115",
+    "401909946",
+    "401909892"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.2776031483562029,
+    "plusMinutes": 0.07929815507684357,
+    "wideVariance": 0.18787024174110256,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "lower_price",
+    "betmgm": "best"
+   }
+  },
+  {
+   "key": "c15b99332759d26013dbcfb249f371cb|4683678|reb|2.5|over",
+   "playerId": "4683678",
+   "playerName": "Scoot Henderson",
+   "teamId": "22",
+   "opponentId": "8",
+   "stat": "reb",
+   "line": 2.5,
+   "side": "over",
+   "book": "fanduel",
+   "decimal": 1.94,
+   "american": -106,
+   "sourceUpdatedAt": "2026-12-27T19:00:15Z",
+   "ev": 0.17562121101662054,
+   "pWinFinal": 0.6059903149570209,
+   "pWinRaw": 0.6117451923637544,
+   "pPush": 0,
+   "breakEven": 0.5154639175257733,
+   "mean": 3.200544701665412,
+   "expMinutes": 29.793687499999997,
+   "flags": [
+    "dispersion_floor"
+   ],
+   "matchedGames": 15,
+   "matchedGameIds": [
+    "401910187",
+    "401910175",
+    "401910162",
+    "401910145",
+    "401910089",
+    "401910074",
+    "401910058",
+    "401909336",
+    "401811016",
+    "401811002",
+    "401810973",
+    "401810959",
+    "401810942",
+    "401810900",
+    "401810887"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.04935659736573972,
+    "plusMinutes": 0.28756612207816923,
+    "wideVariance": 0.09747413011103534,
+    "failing": [
+     "minutes_minus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "best",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "169054107e05e46cd457492d878e90fe|3112335|ast|8.5|under",
+   "playerId": "3112335",
+   "playerName": "Nikola Jokic",
+   "teamId": "7",
+   "opponentId": "11",
+   "stat": "ast",
+   "line": 8.5,
+   "side": "under",
+   "book": "betmgm",
+   "decimal": 2.15,
+   "american": 115,
+   "sourceUpdatedAt": "2026-12-27T19:01:18Z",
+   "ev": 0.17290526359871716,
+   "pWinFinal": 0.5455373319063801,
+   "pWinRaw": 0.5480098385939696,
+   "pPush": 0,
+   "breakEven": 0.46511627906976744,
+   "mean": 8.246180861203209,
+   "expMinutes": 34.31205,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool",
+    "dispersion_floor"
+   ],
+   "matchedGames": 7,
+   "matchedGameIds": [
+    "401909101",
+    "401910184",
+    "401910168",
+    "401910148",
+    "401910132",
+    "401910062",
+    "401811052"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.36858739542560115,
+    "plusMinutes": -0.016994707901101358,
+    "wideVariance": 0.18917512734388398,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "no_market",
+    "fanduel": "no_market",
+    "betmgm": "best"
+   }
+  },
+  {
+   "key": "169054107e05e46cd457492d878e90fe|3138196|ast|2.5|under",
+   "playerId": "3138196",
+   "playerName": "Cameron Johnson",
+   "teamId": "7",
+   "opponentId": "11",
+   "stat": "ast",
+   "line": 2.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 1.75,
+   "american": -133,
+   "sourceUpdatedAt": "2026-12-27T19:00:06Z",
+   "ev": 0.1728522121988939,
+   "pWinFinal": 0.6702012641136537,
+   "pWinRaw": 0.6794425557339523,
+   "pPush": 0,
+   "breakEven": 0.5714285714285714,
+   "mean": 1.9855679615841482,
+   "expMinutes": 26.247400000000003,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 6,
+   "matchedGameIds": [
+    "401909101",
+    "401910184",
+    "401910168",
+    "401910148",
+    "401910132",
+    "401910062"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.2631431508417814,
+    "plusMinutes": 0.08365252548865215,
+    "wideVariance": 0.18249387459031663,
+    "failing": [],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "0bc6f06ce733090aebc162502efa0d7d|4432194|reb|8.5|over",
+   "playerId": "4432194",
+   "playerName": "Day'Ron Sharpe",
+   "teamId": "17",
+   "opponentId": "18",
+   "stat": "reb",
+   "line": 8.5,
+   "side": "over",
+   "book": "fanduel",
+   "decimal": 2.04,
+   "american": 104,
+   "sourceUpdatedAt": "2026-12-27T19:00:38Z",
+   "ev": 0.1707121408565767,
+   "pWinFinal": 0.5738785004198905,
+   "pWinRaw": 0.5778898264838066,
+   "pPush": 0,
+   "breakEven": 0.49019607843137253,
+   "mean": 9.256769901832719,
+   "expMinutes": 28.349400000000003,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool",
+    "dispersion_floor"
+   ],
+   "matchedGames": 7,
+   "matchedGameIds": [
+    "401910137",
+    "401910122",
+    "401910105",
+    "401910098",
+    "401909983",
+    "401810458",
+    "401810404"
+   ],
+   "sensitivity": {
+    "minusMinutes": -0.06708929418298099,
+    "plusMinutes": 0.3788384301504669,
+    "wideVariance": 0.11411709856654051,
+    "failing": [
+     "minutes_minus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "no_market",
+    "fanduel": "best",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "c15b99332759d26013dbcfb249f371cb|4279888|pts|20.5|under",
+   "playerId": "4279888",
+   "playerName": "Ja Morant",
+   "teamId": "22",
+   "opponentId": "8",
+   "stat": "pts",
+   "line": 20.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 1.93,
+   "american": -108,
+   "sourceUpdatedAt": "2026-12-27T19:00:43Z",
+   "ev": 0.16400122660224936,
+   "pWinFinal": 0.6031094438353624,
+   "pWinRaw": 0.6087079007225749,
+   "pPush": 0,
+   "breakEven": 0.5181347150259068,
+   "mean": 18.783544912960593,
+   "expMinutes": 30.03635,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 6,
+   "matchedGameIds": [
+    "401910187",
+    "401910162",
+    "401910145",
+    "401910089",
+    "401910074",
+    "401910058"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.3224386440491489,
+    "plusMinutes": -0.000641706095134198,
+    "wideVariance": 0.17994929887596012,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "1d08c42d1c7e9e05aa7999caa59e843d|4433192|reb|5.5|over",
+   "playerId": "4433192",
+   "playerName": "Tari Eason",
+   "teamId": "10",
+   "opponentId": "25",
+   "stat": "reb",
+   "line": 5.5,
+   "side": "over",
+   "book": "draftkings",
+   "decimal": 2.07,
+   "american": 107,
+   "sourceUpdatedAt": "2026-12-27T19:01:15Z",
+   "ev": 0.16349352747929946,
+   "pWinFinal": 0.5620741678643959,
+   "pWinRaw": 0.5654445628512345,
+   "pPush": 0,
+   "breakEven": 0.48309178743961356,
+   "mean": 6.204767573389631,
+   "expMinutes": 26.46785,
+   "flags": [
+    "dispersion_floor"
+   ],
+   "matchedGames": 30,
+   "matchedGameIds": [
+    "401910179",
+    "401910150",
+    "401910140",
+    "401910128",
+    "401910111",
+    "401910101",
+    "401937117",
+    "401937096",
+    "401910072",
+    "401910064",
+    "401910050",
+    "401909323",
+    "401910043",
+    "401909312",
+    "401910008",
+    "401909998",
+    "401909991",
+    "401909301",
+    "401909974",
+    "401909957",
+    "401909943",
+    "401909930",
+    "401909916",
+    "401909902",
+    "401909283",
+    "401909887",
+    "401909874",
+    "401909856",
+    "401909096",
+    "401909840"
+   ],
+   "sensitivity": {
+    "minusMinutes": -0.036679050269264546,
+    "plusMinutes": 0.3442025806836123,
+    "wideVariance": 0.09697243094746288,
+    "failing": [
+     "minutes_minus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "c9278850beae8cad061017701480f1cd|4066336|pts|19.5|over",
+   "playerId": "4066336",
+   "playerName": "Lauri Markkanen",
+   "teamId": "26",
+   "opponentId": "23",
+   "stat": "pts",
+   "line": 19.5,
+   "side": "over",
+   "book": "fanduel",
+   "decimal": 1.91,
+   "american": -110,
+   "sourceUpdatedAt": "2026-12-27T19:00:12Z",
+   "ev": 0.1632742634829658,
+   "pWinFinal": 0.6090441170067884,
+   "pWinRaw": 0.6149648044352013,
+   "pPush": 0,
+   "breakEven": 0.5235602094240838,
+   "mean": 22.305335247680418,
+   "expMinutes": 33,
+   "flags": [],
+   "matchedGames": 21,
+   "matchedGameIds": [
+    "401910189",
+    "401910178",
+    "401910152",
+    "401910136",
+    "401910124",
+    "401810533",
+    "401810285",
+    "401810260",
+    "401836754",
+    "401810198",
+    "401810190",
+    "401810171",
+    "401810156",
+    "401809819",
+    "401810146",
+    "401810137",
+    "401810060",
+    "401810005",
+    "401809975",
+    "401809953",
+    "401809940"
+   ],
+   "sensitivity": {
+    "minusMinutes": -0.013942783978895201,
+    "plusMinutes": 0.31656700740942634,
+    "wideVariance": 0.07389470207319626,
+    "failing": [
+     "minutes_minus",
+     "variance_wide"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "best",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "c5c7e995033853dc33d3f59eec77f0d5|4576087|ast|1.5|over",
+   "playerId": "4576087",
+   "playerName": "Peyton Watson",
+   "teamId": "5",
+   "opponentId": "27",
+   "stat": "ast",
+   "line": 1.5,
+   "side": "over",
+   "book": "betmgm",
+   "decimal": 2.1,
+   "american": 110,
+   "sourceUpdatedAt": "2026-12-27T19:00:25Z",
+   "ev": 0.1561630694324072,
+   "pWinFinal": 0.5505538425868606,
+   "pWinRaw": 0.5532987270288461,
+   "pPush": 0,
+   "breakEven": 0.47619047619047616,
+   "mean": 1.9575351033036612,
+   "expMinutes": 24.57722727272727,
+   "flags": [],
+   "matchedGames": 11,
+   "matchedGameIds": [
+    "401910174",
+    "401910152",
+    "401910138",
+    "401910121",
+    "401910093",
+    "401909307",
+    "401909995",
+    "401909953",
+    "401909940",
+    "401909289",
+    "401909900"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.030959351952875025,
+    "plusMinutes": 0.26755731446995135,
+    "wideVariance": 0.08178903416877448,
+    "failing": [
+     "minutes_minus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "no_market",
+    "betmgm": "best"
+   }
+  },
+  {
+   "key": "c15b99332759d26013dbcfb249f371cb|5105565|reb|11.5|under",
+   "playerId": "5105565",
+   "playerName": "Donovan Clingan",
+   "teamId": "22",
+   "opponentId": "8",
+   "stat": "reb",
+   "line": 11.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 2.01,
+   "american": 101,
+   "sourceUpdatedAt": "2026-12-27T19:00:43Z",
+   "ev": 0.1511636446107748,
+   "pWinFinal": 0.5727182311496393,
+   "pWinRaw": 0.5766665589347804,
+   "pPush": 0,
+   "breakEven": 0.49751243781094534,
+   "mean": 10.910931339704714,
+   "expMinutes": 28.371100000000002,
+   "flags": [],
+   "matchedGames": 15,
+   "matchedGameIds": [
+    "401910187",
+    "401910175",
+    "401910162",
+    "401910145",
+    "401910089",
+    "401910074",
+    "401910058",
+    "401909336",
+    "401811016",
+    "401811002",
+    "401810973",
+    "401810959",
+    "401810942",
+    "401810900",
+    "401810887"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.37089578743885643,
+    "plusMinutes": -0.06961313414499765,
+    "wideVariance": 0.16289577748584427,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "63b6ce78d173fb2b424ca34daf663502|4277811|ast|2.5|under",
+   "playerId": "4277811",
+   "playerName": "Collin Sexton",
+   "teamId": "13",
+   "opponentId": "29",
+   "stat": "ast",
+   "line": 2.5,
+   "side": "under",
+   "book": "betmgm",
+   "decimal": 2,
+   "american": 100,
+   "sourceUpdatedAt": "2026-12-27T18:57:38Z",
+   "ev": 0.14849051446108952,
+   "pWinFinal": 0.5742452572305448,
+   "pWinRaw": 0.5782764968165995,
+   "pPush": 0,
+   "breakEven": 0.5,
+   "mean": 2.3632824486199278,
+   "expMinutes": 18.494,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool",
+    "dispersion_floor"
+   ],
+   "matchedGames": 6,
+   "matchedGameIds": [
+    "401909099",
+    "401910148",
+    "401910114",
+    "401937115",
+    "401909946",
+    "401909892"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.3396983545473935,
+    "plusMinutes": -0.03126042787031458,
+    "wideVariance": 0.17426292471904015,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "no_market",
+    "betmgm": "best"
+   }
+  },
+  {
+   "key": "6096ed1bf26268622d4bc6f3da0f0c7d|3032977|ast|4.5|under",
+   "playerId": "3032977",
+   "playerName": "Giannis Antetokounmpo",
+   "teamId": "14",
+   "opponentId": "30",
+   "stat": "ast",
+   "line": 4.5,
+   "side": "under",
+   "book": "fanduel",
+   "decimal": 2.18,
+   "american": 118,
+   "sourceUpdatedAt": "2026-12-27T19:00:10Z",
+   "ev": 0.144873062193693,
+   "pWinFinal": 0.5251711294466481,
+   "pWinRaw": 0.5265378275663133,
+   "pPush": 0,
+   "breakEven": 0.4587155963302752,
+   "mean": 4.540850031438562,
+   "expMinutes": 30.30670344827586,
+   "flags": [],
+   "matchedGames": 29,
+   "matchedGameIds": [
+    "401909098",
+    "401910177",
+    "401910163",
+    "401910153",
+    "401910134",
+    "401910125",
+    "401910108",
+    "401910094",
+    "401937111",
+    "401910086",
+    "401910070",
+    "401910054",
+    "401909326",
+    "401909317",
+    "401910009",
+    "401909998",
+    "401909982",
+    "401909298",
+    "401909963",
+    "401909951",
+    "401909937",
+    "401909935",
+    "401909921",
+    "401909282",
+    "401909881",
+    "401909871",
+    "401909853",
+    "401909847",
+    "401909091"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.3106932485489541,
+    "plusMinutes": -0.011011244893253558,
+    "wideVariance": 0.17787697154008697,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "best",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "63b6ce78d173fb2b424ca34daf663502|3907498|reb|2.5|under",
+   "playerId": "3907498",
+   "playerName": "Matisse Thybulle",
+   "teamId": "13",
+   "opponentId": "29",
+   "stat": "reb",
+   "line": 2.5,
+   "side": "under",
+   "book": "betmgm",
+   "decimal": 1.83,
+   "american": -120,
+   "sourceUpdatedAt": "2026-12-27T18:57:38Z",
+   "ev": 0.1431511907731704,
+   "pWinFinal": 0.6246727818432625,
+   "pWinRaw": 0.6314420472780838,
+   "pPush": 0,
+   "breakEven": 0.5464480874316939,
+   "mean": 2.166248937674635,
+   "expMinutes": 22.313299999999998,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 5,
+   "matchedGameIds": [
+    "401909099",
+    "401910114",
+    "401937115",
+    "401909946",
+    "401909892"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.27344655035284915,
+    "plusMinutes": 0.017409684392025004,
+    "wideVariance": 0.16419525168540328,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "lower_price",
+    "betmgm": "best"
+   }
+  },
+  {
+   "key": "c9278850beae8cad061017701480f1cd|4433627|ast|7.5|under",
+   "playerId": "4433627",
+   "playerName": "Keyonte George",
+   "teamId": "26",
+   "opponentId": "23",
+   "stat": "ast",
+   "line": 7.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 1.92,
+   "american": -109,
+   "sourceUpdatedAt": "2026-12-27T19:01:17Z",
+   "ev": 0.14257901091035385,
+   "pWinFinal": 0.5950932348491427,
+   "pWinRaw": 0.6002564415910835,
+   "pPush": 0,
+   "breakEven": 0.5208333333333334,
+   "mean": 6.916941330078871,
+   "expMinutes": 32.6,
+   "flags": [],
+   "matchedGames": 24,
+   "matchedGameIds": [
+    "401910189",
+    "401910178",
+    "401910152",
+    "401910136",
+    "401910124",
+    "401810533",
+    "401810285",
+    "401810274",
+    "401810260",
+    "401810234",
+    "401836754",
+    "401810218",
+    "401810198",
+    "401810190",
+    "401810171",
+    "401810156",
+    "401809819",
+    "401810146",
+    "401810137",
+    "401810060",
+    "401810005",
+    "401809975",
+    "401809953",
+    "401809940"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.30442195654814064,
+    "plusMinutes": -0.01935180970629763,
+    "wideVariance": 0.14757464508467888,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "169054107e05e46cd457492d878e90fe|3138196|reb|3.5|under",
+   "playerId": "3138196",
+   "playerName": "Cameron Johnson",
+   "teamId": "7",
+   "opponentId": "11",
+   "stat": "reb",
+   "line": 3.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 2.12,
+   "american": 112,
+   "sourceUpdatedAt": "2026-12-27T19:00:06Z",
+   "ev": 0.1397989692082301,
+   "pWinFinal": 0.5376410232114293,
+   "pWinRaw": 0.5396847898908057,
+   "pPush": 0,
+   "breakEven": 0.4716981132075471,
+   "mean": 3.5190271068411607,
+   "expMinutes": 26.247400000000003,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool",
+    "dispersion_floor"
+   ],
+   "matchedGames": 6,
+   "matchedGameIds": [
+    "401909101",
+    "401910184",
+    "401910168",
+    "401910148",
+    "401910132",
+    "401910062"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.3026940288671547,
+    "plusMinutes": -0.015983569823332155,
+    "wideVariance": 0.1851354616404225,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "169054107e05e46cd457492d878e90fe|3936299|pts|26.5|under",
+   "playerId": "3936299",
+   "playerName": "Jamal Murray",
+   "teamId": "7",
+   "opponentId": "11",
+   "stat": "pts",
+   "line": 26.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 1.91,
+   "american": -110,
+   "sourceUpdatedAt": "2026-12-27T19:00:06Z",
+   "ev": 0.13630299153030445,
+   "pWinFinal": 0.5949230322148191,
+   "pWinRaw": 0.6000769975907424,
+   "pPush": 0,
+   "breakEven": 0.5235602094240838,
+   "mean": 24.585792252475027,
+   "expMinutes": 34.2,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 5,
+   "matchedGameIds": [
+    "401909101",
+    "401910184",
+    "401910168",
+    "401910148",
+    "401910132"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.2756488239747079,
+    "plusMinutes": 0.00032092982059839237,
+    "wideVariance": 0.15598590693666226,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "905903cb978f25e3d19378be9f4d166a|5124612|pts|13.5|under",
+   "playerId": "5124612",
+   "playerName": "VJ Edgecombe",
+   "teamId": "20",
+   "opponentId": "12",
+   "stat": "pts",
+   "line": 13.5,
+   "side": "under",
+   "book": "betmgm",
+   "decimal": 1.95,
+   "american": -105,
+   "sourceUpdatedAt": "2026-12-27T19:00:38Z",
+   "ev": 0.13479107608036167,
+   "pWinFinal": 0.5819441415796727,
+   "pWinRaw": 0.5863934017708725,
+   "pPush": 0,
+   "breakEven": 0.5128205128205129,
+   "mean": 12.623148529051347,
+   "expMinutes": 34.01858571428571,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 7,
+   "matchedGameIds": [
+    "401909099",
+    "401910179",
+    "401910159",
+    "401909317",
+    "401910037",
+    "401909985",
+    "401909897"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.2840284589278701,
+    "plusMinutes": -0.007687817725709867,
+    "wideVariance": 0.1595818490230677,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "lower_price",
+    "betmgm": "best"
+   }
+  },
+  {
+   "key": "c9278850beae8cad061017701480f1cd|4431679|reb|7.5|under",
+   "playerId": "4431679",
+   "playerName": "Precious Achiuwa",
+   "teamId": "23",
+   "opponentId": "26",
+   "stat": "reb",
+   "line": 7.5,
+   "side": "under",
+   "book": "fanduel",
+   "decimal": 1.76,
+   "american": -132,
+   "sourceUpdatedAt": "2026-12-27T19:00:12Z",
+   "ev": 0.133620905330683,
+   "pWinFinal": 0.6441027871197063,
+   "pWinRaw": 0.651927029119353,
+   "pPush": 0,
+   "breakEven": 0.5681818181818182,
+   "mean": 6.516368992759819,
+   "expMinutes": 30.096575,
+   "flags": [
+    "dispersion_floor"
+   ],
+   "matchedGames": 12,
+   "matchedGameIds": [
+    "401910185",
+    "401910161",
+    "401910153",
+    "401910143",
+    "401910103",
+    "401909295",
+    "401909934",
+    "401909913",
+    "401909899",
+    "401909894",
+    "401909879",
+    "401909867"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.25851311712591607,
+    "plusMinutes": 0.001875454880475913,
+    "wideVariance": 0.1320486688697995,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "best",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "c15b99332759d26013dbcfb249f371cb|4683021|reb|7.5|over",
+   "playerId": "4683021",
+   "playerName": "Deni Avdija",
+   "teamId": "22",
+   "opponentId": "8",
+   "stat": "reb",
+   "line": 7.5,
+   "side": "over",
+   "book": "fanduel",
+   "decimal": 2.04,
+   "american": 104,
+   "sourceUpdatedAt": "2026-12-27T19:00:15Z",
+   "ev": 0.13086271278937478,
+   "pWinFinal": 0.5543444670536151,
+   "pWinRaw": 0.5572951682167793,
+   "pPush": 0,
+   "breakEven": 0.49019607843137253,
+   "mean": 8.26244425818737,
+   "expMinutes": 35.911425,
+   "flags": [],
+   "matchedGames": 15,
+   "matchedGameIds": [
+    "401910187",
+    "401910175",
+    "401910162",
+    "401910145",
+    "401910089",
+    "401910074",
+    "401910058",
+    "401909336",
+    "401811016",
+    "401811002",
+    "401810973",
+    "401810959",
+    "401810942",
+    "401810900",
+    "401810887"
+   ],
+   "sensitivity": {
+    "minusMinutes": -0.026804579910661097,
+    "plusMinutes": 0.2775347799223409,
+    "wideVariance": 0.06953993991469543,
+    "failing": [
+     "minutes_minus",
+     "variance_wide"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "best",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "0bc6f06ce733090aebc162502efa0d7d|3064514|ast|4.5|under",
+   "playerId": "3064514",
+   "playerName": "Julius Randle",
+   "teamId": "17",
+   "opponentId": "18",
+   "stat": "ast",
+   "line": 4.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 1.68,
+   "american": -147,
+   "sourceUpdatedAt": "2026-12-27T19:00:38Z",
+   "ev": 0.12639547142669794,
+   "pWinFinal": 0.670473494896844,
+   "pWinRaw": 0.6797295676297775,
+   "pPush": 0,
+   "breakEven": 0.5952380952380952,
+   "mean": 3.697032652794446,
+   "expMinutes": 33.8795,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool",
+    "dispersion_floor"
+   ],
+   "matchedGames": 6,
+   "matchedGameIds": [
+    "401910162",
+    "401910137",
+    "401910122",
+    "401910105",
+    "401910098",
+    "401909983"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.222356022488432,
+    "plusMinutes": 0.028231287779498015,
+    "wideVariance": 0.12133012713419056,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "c15b99332759d26013dbcfb249f371cb|4279888|reb|3.5|under",
+   "playerId": "4279888",
+   "playerName": "Ja Morant",
+   "teamId": "22",
+   "opponentId": "8",
+   "stat": "reb",
+   "line": 3.5,
+   "side": "under",
+   "book": "betmgm",
+   "decimal": 1.91,
+   "american": -110,
+   "sourceUpdatedAt": "2026-12-27T19:00:54Z",
+   "ev": 0.12482106602621146,
+   "pWinFinal": 0.5889115528933044,
+   "pWinRaw": 0.5937391174415441,
+   "pPush": 0,
+   "breakEven": 0.5235602094240838,
+   "mean": 3.2860068382494823,
+   "expMinutes": 30.03635,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 6,
+   "matchedGameIds": [
+    "401910187",
+    "401910162",
+    "401910145",
+    "401910089",
+    "401910074",
+    "401910058"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.23547172221043677,
+    "plusMinutes": 0.017335056372092705,
+    "wideVariance": 0.15695159050610563,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "lower_price",
+    "betmgm": "best"
+   }
+  },
+  {
+   "key": "169054107e05e46cd457492d878e90fe|4431767|ast|2.5|under",
+   "playerId": "4431767",
+   "playerName": "Christian Braun",
+   "teamId": "7",
+   "opponentId": "11",
+   "stat": "ast",
+   "line": 2.5,
+   "side": "under",
+   "book": "betmgm",
+   "decimal": 1.62,
+   "american": -161,
+   "sourceUpdatedAt": "2026-12-27T19:01:18Z",
+   "ev": 0.12369236675469697,
+   "pWinFinal": 0.6936372634288253,
+   "pWinRaw": 0.7041510420968111,
+   "pPush": 0,
+   "breakEven": 0.6172839506172839,
+   "mean": 1.8839645204997386,
+   "expMinutes": 26.6,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool",
+    "dispersion_floor"
+   ],
+   "matchedGames": 5,
+   "matchedGameIds": [
+    "401909101",
+    "401910184",
+    "401910168",
+    "401910148",
+    "401910132"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.20650714893816718,
+    "plusMinutes": 0.039467681310490665,
+    "wideVariance": 0.1243192402714482,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "no_market",
+    "betmgm": "best"
+   }
+  },
+  {
+   "key": "6096ed1bf26268622d4bc6f3da0f0c7d|3032977|pts|25.5|under",
+   "playerId": "3032977",
+   "playerName": "Giannis Antetokounmpo",
+   "teamId": "14",
+   "opponentId": "30",
+   "stat": "pts",
+   "line": 25.5,
+   "side": "under",
+   "book": "betmgm",
+   "decimal": 2,
+   "american": 100,
+   "sourceUpdatedAt": "2026-12-27T18:59:05Z",
+   "ev": 0.1232585169612177,
+   "pWinFinal": 0.5616292584806089,
+   "pWinRaw": 0.5649754965530931,
+   "pPush": 0,
+   "breakEven": 0.5,
+   "mean": 24.056846176159155,
+   "expMinutes": 30.30670344827586,
+   "flags": [],
+   "matchedGames": 29,
+   "matchedGameIds": [
+    "401909098",
+    "401910177",
+    "401910163",
+    "401910153",
+    "401910134",
+    "401910125",
+    "401910108",
+    "401910094",
+    "401937111",
+    "401910086",
+    "401910070",
+    "401910054",
+    "401909326",
+    "401909317",
+    "401910009",
+    "401909998",
+    "401909982",
+    "401909298",
+    "401909963",
+    "401909951",
+    "401909937",
+    "401909935",
+    "401909921",
+    "401909282",
+    "401909881",
+    "401909871",
+    "401909853",
+    "401909847",
+    "401909091"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.38157202271276036,
+    "plusMinutes": -0.12990416305861352,
+    "wideVariance": 0.14150675840067128,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "lower_price",
+    "betmgm": "best"
+   }
+  },
+  {
+   "key": "905903cb978f25e3d19378be9f4d166a|3917376|ast|3.5|under",
+   "playerId": "3917376",
+   "playerName": "Jaylen Brown",
+   "teamId": "20",
+   "opponentId": "12",
+   "stat": "ast",
+   "line": 3.5,
+   "side": "under",
+   "book": "fanduel",
+   "decimal": 1.72,
+   "american": -139,
+   "sourceUpdatedAt": "2026-12-27T19:00:50Z",
+   "ev": 0.11808979479842557,
+   "pWinFinal": 0.6500522062781544,
+   "pWinRaw": 0.6581994794709062,
+   "pPush": 0,
+   "breakEven": 0.5813953488372093,
+   "mean": 2.929479192360636,
+   "expMinutes": 27.852737499999996,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool",
+    "dispersion_floor"
+   ],
+   "matchedGames": 8,
+   "matchedGameIds": [
+    "401909099",
+    "401910179",
+    "401910159",
+    "401909317",
+    "401910037",
+    "401909985",
+    "401909897",
+    "401909866"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.22554780162222243,
+    "plusMinutes": 0.009487825051395171,
+    "wideVariance": 0.12180476735639773,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "best",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "6096ed1bf26268622d4bc6f3da0f0c7d|4278053|reb|2.5|under",
+   "playerId": "4278053",
+   "playerName": "Davion Mitchell",
+   "teamId": "14",
+   "opponentId": "30",
+   "stat": "reb",
+   "line": 2.5,
+   "side": "under",
+   "book": "fanduel",
+   "decimal": 1.77,
+   "american": -130,
+   "sourceUpdatedAt": "2026-12-27T19:00:10Z",
+   "ev": 0.10841267485153161,
+   "pWinFinal": 0.6262218501986054,
+   "pWinRaw": 0.6330752242473435,
+   "pPush": 0,
+   "breakEven": 0.5649717514124294,
+   "mean": 2.157356042725619,
+   "expMinutes": 30.97375,
+   "flags": [],
+   "matchedGames": 30,
+   "matchedGameIds": [
+    "401909098",
+    "401910177",
+    "401910163",
+    "401910153",
+    "401910125",
+    "401910108",
+    "401910094",
+    "401937111",
+    "401937103",
+    "401910086",
+    "401910070",
+    "401910054",
+    "401909326",
+    "401909317",
+    "401910030",
+    "401910009",
+    "401909998",
+    "401909982",
+    "401909298",
+    "401909963",
+    "401909951",
+    "401909937",
+    "401909935",
+    "401909921",
+    "401909282",
+    "401909881",
+    "401909871",
+    "401909853",
+    "401909847",
+    "401909091"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.19975861850761467,
+    "plusMinutes": 0.018683157189688104,
+    "wideVariance": 0.12762760587027017,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "best",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "63b6ce78d173fb2b424ca34daf663502|4592691|pts|7.5|under",
+   "playerId": "4592691",
+   "playerName": "Jake LaRavia",
+   "teamId": "13",
+   "opponentId": "29",
+   "stat": "pts",
+   "line": 7.5,
+   "side": "under",
+   "book": "betmgm",
+   "decimal": 1.85,
+   "american": -118,
+   "sourceUpdatedAt": "2026-12-27T18:57:38Z",
+   "ev": 0.10552806083857547,
+   "pWinFinal": 0.5975827355884191,
+   "pWinRaw": 0.6028811129029195,
+   "pPush": 0,
+   "breakEven": 0.5405405405405405,
+   "mean": 6.954208876684645,
+   "expMinutes": 30.124499999999998,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 6,
+   "matchedGameIds": [
+    "401909099",
+    "401910148",
+    "401910114",
+    "401937115",
+    "401909946",
+    "401909892"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.22397537416930713,
+    "plusMinutes": -0.007612824255927797,
+    "wideVariance": 0.1379028298424948,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "lower_price",
+    "betmgm": "best"
+   }
+  },
+  {
+   "key": "63b6ce78d173fb2b424ca34daf663502|4592691|ast|1.5|under",
+   "playerId": "4592691",
+   "playerName": "Jake LaRavia",
+   "teamId": "13",
+   "opponentId": "29",
+   "stat": "ast",
+   "line": 1.5,
+   "side": "under",
+   "book": "betmgm",
+   "decimal": 2.4,
+   "american": 140,
+   "sourceUpdatedAt": "2026-12-27T18:57:38Z",
+   "ev": 0.10475915076192222,
+   "pWinFinal": 0.4603163128174676,
+   "pWinRaw": 0.4581616371296443,
+   "pPush": 0,
+   "breakEven": 0.4166666666666667,
+   "mean": 1.8652816076343701,
+   "expMinutes": 30.124499999999998,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 6,
+   "matchedGameIds": [
+    "401909099",
+    "401910148",
+    "401910114",
+    "401937115",
+    "401909946",
+    "401909892"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.22490916261070992,
+    "plusMinutes": -0.005360606916249622,
+    "wideVariance": 0.17974701442040364,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "no_market",
+    "betmgm": "best"
+   }
+  },
+  {
+   "key": "c15b99332759d26013dbcfb249f371cb|3995|ast|4.5|over",
+   "playerId": "3995",
+   "playerName": "Jrue Holiday",
+   "teamId": "22",
+   "opponentId": "8",
+   "stat": "ast",
+   "line": 4.5,
+   "side": "over",
+   "book": "draftkings",
+   "decimal": 2.26,
+   "american": 126,
+   "sourceUpdatedAt": "2026-12-27T19:00:43Z",
+   "ev": 0.10235732559048394,
+   "pWinFinal": 0.4877687281373823,
+   "pWinRaw": 0.4871046158538559,
+   "pPush": 0,
+   "breakEven": 0.4424778761061947,
+   "mean": 4.625556066007721,
+   "expMinutes": 30.14345,
+   "flags": [],
+   "matchedGames": 15,
+   "matchedGameIds": [
+    "401910187",
+    "401910175",
+    "401910162",
+    "401910145",
+    "401910089",
+    "401910074",
+    "401910058",
+    "401909336",
+    "401811016",
+    "401811002",
+    "401810973",
+    "401810959",
+    "401810942",
+    "401810900",
+    "401810887"
+   ],
+   "sensitivity": {
+    "minusMinutes": -0.07091212629732635,
+    "plusMinutes": 0.26394252263172135,
+    "wideVariance": 0.0640533068397594,
+    "failing": [
+     "minutes_minus",
+     "variance_wide"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "no_market",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "c9278850beae8cad061017701480f1cd|3064440|reb|3.5|under",
+   "playerId": "3064440",
+   "playerName": "Zach LaVine",
+   "teamId": "23",
+   "opponentId": "26",
+   "stat": "reb",
+   "line": 3.5,
+   "side": "under",
+   "book": "fanduel",
+   "decimal": 1.68,
+   "american": -147,
+   "sourceUpdatedAt": "2026-12-27T19:00:12Z",
+   "ev": 0.10010825501104659,
+   "pWinFinal": 0.6548263422684801,
+   "pWinRaw": 0.6632328331771009,
+   "pPush": 0,
+   "breakEven": 0.5952380952380952,
+   "mean": 2.9057386693192924,
+   "expMinutes": 29.276925000000002,
+   "flags": [],
+   "matchedGames": 12,
+   "matchedGameIds": [
+    "401910185",
+    "401910161",
+    "401910153",
+    "401910143",
+    "401910103",
+    "401909295",
+    "401909934",
+    "401909913",
+    "401909899",
+    "401909894",
+    "401909879",
+    "401909867"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.19819052884302896,
+    "plusMinutes": 0.0008603252537037198,
+    "wideVariance": 0.1048727438069113,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "best",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "c5c7e995033853dc33d3f59eec77f0d5|4432158|ast|3.5|over",
+   "playerId": "4432158",
+   "playerName": "Evan Mobley",
+   "teamId": "5",
+   "opponentId": "27",
+   "stat": "ast",
+   "line": 3.5,
+   "side": "over",
+   "book": "draftkings",
+   "decimal": 2.34,
+   "american": 134,
+   "sourceUpdatedAt": "2026-12-27T19:01:17Z",
+   "ev": 0.0982450089745811,
+   "pWinFinal": 0.4693354739207612,
+   "pWinRaw": 0.467670504924366,
+   "pPush": 0,
+   "breakEven": 0.4273504273504274,
+   "mean": 3.5141845455201017,
+   "expMinutes": 33.158825,
+   "flags": [
+    "dispersion_floor"
+   ],
+   "matchedGames": 16,
+   "matchedGameIds": [
+    "401910174",
+    "401910160",
+    "401910152",
+    "401910138",
+    "401910121",
+    "401910093",
+    "401909953",
+    "401909940",
+    "401909289",
+    "401909929",
+    "401909907",
+    "401909900",
+    "401810110",
+    "401810096",
+    "401810083",
+    "401810080"
+   ],
+   "sensitivity": {
+    "minusMinutes": -0.05189866717622049,
+    "plusMinutes": 0.24110171764433197,
+    "wideVariance": 0.06359043145672294,
+    "failing": [
+     "minutes_minus",
+     "variance_wide"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "c15b99332759d26013dbcfb249f371cb|5105565|pts|10.5|under",
+   "playerId": "5105565",
+   "playerName": "Donovan Clingan",
+   "teamId": "22",
+   "opponentId": "8",
+   "stat": "pts",
+   "line": 10.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 2.02,
+   "american": 102,
+   "sourceUpdatedAt": "2026-12-27T19:00:43Z",
+   "ev": 0.09784675045719282,
+   "pWinFinal": 0.543488490325343,
+   "pWinRaw": 0.5458497525833874,
+   "pPush": 0,
+   "breakEven": 0.49504950495049505,
+   "mean": 10.780571917043765,
+   "expMinutes": 28.371100000000002,
+   "flags": [],
+   "matchedGames": 15,
+   "matchedGameIds": [
+    "401910187",
+    "401910175",
+    "401910162",
+    "401910145",
+    "401910089",
+    "401910074",
+    "401910058",
+    "401909336",
+    "401811016",
+    "401811002",
+    "401810973",
+    "401810959",
+    "401810942",
+    "401810900",
+    "401810887"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.2346283286887536,
+    "plusMinutes": -0.027627383533976035,
+    "wideVariance": 0.15780721195181024,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "c9278850beae8cad061017701480f1cd|4873138|reb|5.5|under",
+   "playerId": "4873138",
+   "playerName": "Ace Bailey",
+   "teamId": "26",
+   "opponentId": "23",
+   "stat": "reb",
+   "line": 5.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 1.64,
+   "american": -156,
+   "sourceUpdatedAt": "2026-12-27T19:01:17Z",
+   "ev": 0.09756722257323847,
+   "pWinFinal": 0.6692483064470967,
+   "pWinRaw": 0.6784378560327852,
+   "pPush": 0,
+   "breakEven": 0.6097560975609756,
+   "mean": 4.589085407939113,
+   "expMinutes": 31.6,
+   "flags": [
+    "dispersion_floor"
+   ],
+   "matchedGames": 24,
+   "matchedGameIds": [
+    "401910189",
+    "401910178",
+    "401910152",
+    "401910136",
+    "401910124",
+    "401810533",
+    "401810285",
+    "401810274",
+    "401810260",
+    "401810234",
+    "401836754",
+    "401810218",
+    "401810198",
+    "401810190",
+    "401810171",
+    "401810156",
+    "401809819",
+    "401810146",
+    "401810137",
+    "401810060",
+    "401810005",
+    "401809975",
+    "401809953",
+    "401809940"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.2105488823917423,
+    "plusMinutes": -0.018750942472791132,
+    "wideVariance": 0.08834286183822787,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "c5c7e995033853dc33d3f59eec77f0d5|3992|pts|18.5|under",
+   "playerId": "3992",
+   "playerName": "James Harden",
+   "teamId": "5",
+   "opponentId": "27",
+   "stat": "pts",
+   "line": 18.5,
+   "side": "under",
+   "book": "fanduel",
+   "decimal": 1.96,
+   "american": -104,
+   "sourceUpdatedAt": "2026-12-27T19:00:50Z",
+   "ev": 0.09727241037718659,
+   "pWinFinal": 0.5598328624373401,
+   "pWinRaw": 0.5630815629281394,
+   "pPush": 0,
+   "breakEven": 0.5102040816326531,
+   "mean": 18.51514280539479,
+   "expMinutes": 34.3518,
+   "flags": [],
+   "matchedGames": 15,
+   "matchedGameIds": [
+    "401910174",
+    "401910160",
+    "401910152",
+    "401910138",
+    "401910121",
+    "401910093",
+    "401909307",
+    "401910007",
+    "401909995",
+    "401909953",
+    "401909940",
+    "401909289",
+    "401909929",
+    "401909907",
+    "401909900"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.2075235328608641,
+    "plusMinutes": -0.004249384367619458,
+    "wideVariance": 0.14649560424019492,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "best",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "0bc6f06ce733090aebc162502efa0d7d|3064514|pts|20.5|over",
+   "playerId": "3064514",
+   "playerName": "Julius Randle",
+   "teamId": "17",
+   "opponentId": "18",
+   "stat": "pts",
+   "line": 20.5,
+   "side": "over",
+   "book": "draftkings",
+   "decimal": 1.93,
+   "american": -108,
+   "sourceUpdatedAt": "2026-12-27T19:00:38Z",
+   "ev": 0.09562771034393702,
+   "pWinFinal": 0.5676827514735425,
+   "pWinRaw": 0.5713576715588218,
+   "pPush": 0,
+   "breakEven": 0.5181347150259068,
+   "mean": 21.58765043898404,
+   "expMinutes": 33.8795,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 6,
+   "matchedGameIds": [
+    "401910162",
+    "401910137",
+    "401910122",
+    "401910105",
+    "401910098",
+    "401909983"
+   ],
+   "sensitivity": {
+    "minusMinutes": -0.12148258760121,
+    "plusMinutes": 0.29029617743726843,
+    "wideVariance": 0.024727100897797616,
+    "failing": [
+     "minutes_minus",
+     "variance_wide"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "c15b99332759d26013dbcfb249f371cb|3995|reb|3.5|over",
+   "playerId": "3995",
+   "playerName": "Jrue Holiday",
+   "teamId": "22",
+   "opponentId": "8",
+   "stat": "reb",
+   "line": 3.5,
+   "side": "over",
+   "book": "fanduel",
+   "decimal": 1.76,
+   "american": -132,
+   "sourceUpdatedAt": "2026-12-27T19:00:15Z",
+   "ev": 0.09462045357713761,
+   "pWinFinal": 0.6219434395324646,
+   "pWinRaw": 0.6285645118950602,
+   "pPush": 0,
+   "breakEven": 0.5681818181818182,
+   "mean": 4.455390151535549,
+   "expMinutes": 30.14345,
+   "flags": [],
+   "matchedGames": 15,
+   "matchedGameIds": [
+    "401910187",
+    "401910175",
+    "401910162",
+    "401910145",
+    "401910089",
+    "401910074",
+    "401910058",
+    "401909336",
+    "401811016",
+    "401811002",
+    "401810973",
+    "401810959",
+    "401810942",
+    "401810900",
+    "401810887"
+   ],
+   "sensitivity": {
+    "minusMinutes": -0.029252678592005033,
+    "plusMinutes": 0.20234593982786608,
+    "wideVariance": 0.022158857540162502,
+    "failing": [
+     "minutes_minus",
+     "variance_wide"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "no_market",
+    "fanduel": "best",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "c9278850beae8cad061017701480f1cd|4277961|reb|4.5|under",
+   "playerId": "4277961",
+   "playerName": "Jaren Jackson Jr.",
+   "teamId": "26",
+   "opponentId": "23",
+   "stat": "reb",
+   "line": 4.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 1.63,
+   "american": -159,
+   "sourceUpdatedAt": "2026-12-27T19:01:17Z",
+   "ev": 0.09432912323179754,
+   "pWinFinal": 0.6713675602649065,
+   "pWinRaw": 0.6806721774010611,
+   "pPush": 0,
+   "breakEven": 0.6134969325153374,
+   "mean": 3.692025628600629,
+   "expMinutes": 19,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool",
+    "dispersion_floor"
+   ],
+   "matchedGames": 5,
+   "matchedGameIds": [
+    "401910189",
+    "401910178",
+    "401910152",
+    "401910136",
+    "401910124"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.2565384626127096,
+    "plusMinutes": -0.07512588769592948,
+    "wideVariance": 0.08849672013512966,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "1d08c42d1c7e9e05aa7999caa59e843d|2991230|pts|11.5|under",
+   "playerId": "2991230",
+   "playerName": "Fred VanVleet",
+   "teamId": "10",
+   "opponentId": "25",
+   "stat": "pts",
+   "line": 11.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 1.92,
+   "american": -109,
+   "sourceUpdatedAt": "2026-12-27T19:01:15Z",
+   "ev": 0.09270706993825995,
+   "pWinFinal": 0.5691182655928437,
+   "pWinRaw": 0.5728711287220283,
+   "pPush": 0,
+   "breakEven": 0.5208333333333334,
+   "mean": 11.150052836422075,
+   "expMinutes": 27.77268,
+   "flags": [],
+   "matchedGames": 25,
+   "matchedGameIds": [
+    "401910179",
+    "401910150",
+    "401910140",
+    "401910128",
+    "401910101",
+    "401937117",
+    "401937096",
+    "401910064",
+    "401910050",
+    "401909323",
+    "401910043",
+    "401909312",
+    "401910008",
+    "401909998",
+    "401909301",
+    "401909974",
+    "401909957",
+    "401909943",
+    "401909930",
+    "401909916",
+    "401909283",
+    "401909887",
+    "401909874",
+    "401909096",
+    "401909840"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.23752301986462265,
+    "plusMinutes": -0.04082469529013605,
+    "wideVariance": 0.1336157075728056,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "905903cb978f25e3d19378be9f4d166a|1966|pts|17.5|over",
+   "playerId": "1966",
+   "playerName": "LeBron James",
+   "teamId": "20",
+   "opponentId": "12",
+   "stat": "pts",
+   "line": 17.5,
+   "side": "over",
+   "book": "fanduel",
+   "decimal": 1.85,
+   "american": -118,
+   "sourceUpdatedAt": "2026-12-27T19:00:50Z",
+   "ev": 0.09201947884308681,
+   "pWinFinal": 0.5902807993746415,
+   "pWinRaw": 0.5951827088820679,
+   "pPush": 0,
+   "breakEven": 0.5405405405405405,
+   "mean": 18.549177322588417,
+   "expMinutes": 33.063050000000004,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 6,
+   "matchedGameIds": [
+    "401909099",
+    "401910159",
+    "401909317",
+    "401910037",
+    "401909985",
+    "401909866"
+   ],
+   "sensitivity": {
+    "minusMinutes": -0.13320745163454212,
+    "plusMinutes": 0.2791841822010107,
+    "wideVariance": 0.01722721175551667,
+    "failing": [
+     "minutes_minus",
+     "variance_wide"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "best",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "1d08c42d1c7e9e05aa7999caa59e843d|4433192|pts|9.5|over",
+   "playerId": "4433192",
+   "playerName": "Tari Eason",
+   "teamId": "10",
+   "opponentId": "25",
+   "stat": "pts",
+   "line": 9.5,
+   "side": "over",
+   "book": "draftkings",
+   "decimal": 1.86,
+   "american": -116,
+   "sourceUpdatedAt": "2026-12-27T19:01:15Z",
+   "ev": 0.09109835302688551,
+   "pWinFinal": 0.58661201775639,
+   "pWinRaw": 0.5913147261532841,
+   "pPush": 0,
+   "breakEven": 0.5376344086021505,
+   "mean": 11.310280571042068,
+   "expMinutes": 26.46785,
+   "flags": [],
+   "matchedGames": 30,
+   "matchedGameIds": [
+    "401910179",
+    "401910150",
+    "401910140",
+    "401910128",
+    "401910111",
+    "401910101",
+    "401937117",
+    "401937096",
+    "401910072",
+    "401910064",
+    "401910050",
+    "401909323",
+    "401910043",
+    "401909312",
+    "401910008",
+    "401909998",
+    "401909991",
+    "401909301",
+    "401909974",
+    "401909957",
+    "401909943",
+    "401909930",
+    "401909916",
+    "401909902",
+    "401909283",
+    "401909887",
+    "401909874",
+    "401909856",
+    "401909096",
+    "401909840"
+   ],
+   "sensitivity": {
+    "minusMinutes": -0.07943530444217312,
+    "plusMinutes": 0.2397303336691855,
+    "wideVariance": -0.0001173551423543917,
+    "failing": [
+     "minutes_minus",
+     "variance_wide"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "c5c7e995033853dc33d3f59eec77f0d5|4066328|pts|13.5|under",
+   "playerId": "4066328",
+   "playerName": "Jarrett Allen",
+   "teamId": "5",
+   "opponentId": "27",
+   "stat": "pts",
+   "line": 13.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 1.85,
+   "american": -118,
+   "sourceUpdatedAt": "2026-12-27T19:01:17Z",
+   "ev": 0.09020290059070013,
+   "pWinFinal": 0.5892988651841622,
+   "pWinRaw": 0.5941474593401815,
+   "pPush": 0,
+   "breakEven": 0.5405405405405405,
+   "mean": 12.930688202028747,
+   "expMinutes": 27.263376923076923,
+   "flags": [],
+   "matchedGames": 18,
+   "matchedGameIds": [
+    "401910174",
+    "401910160",
+    "401910152",
+    "401910138",
+    "401910121",
+    "401910093",
+    "401909307",
+    "401910007",
+    "401909995",
+    "401909953",
+    "401909929",
+    "401909907",
+    "401909900",
+    "401810110",
+    "401810096",
+    "401810083",
+    "401810080",
+    "401810072"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.21460171601109368,
+    "plusMinutes": -0.028006988603521854,
+    "wideVariance": 0.128716463423189,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "no_market",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "c15b99332759d26013dbcfb249f371cb|3157465|reb|2.5|under",
+   "playerId": "3157465",
+   "playerName": "Duncan Robinson",
+   "teamId": "8",
+   "opponentId": "22",
+   "stat": "reb",
+   "line": 2.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 1.76,
+   "american": -132,
+   "sourceUpdatedAt": "2026-12-27T19:00:43Z",
+   "ev": 0.09018609758198165,
+   "pWinFinal": 0.6194239190806714,
+   "pWinRaw": 0.625908190912674,
+   "pPush": 0,
+   "breakEven": 0.5681818181818182,
+   "mean": 2.1817479871491776,
+   "expMinutes": 28.94095,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool",
+    "dispersion_floor",
+    "minutes_prior_season"
+   ],
+   "matchedGames": 5,
+   "matchedGameIds": [
+    "401910192",
+    "401810399",
+    "401810372",
+    "401809783",
+    "401810069"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.1897660423863028,
+    "plusMinutes": -0.007323404288172464,
+    "wideVariance": 0.1102216603039129,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "6096ed1bf26268622d4bc6f3da0f0c7d|4601025|reb|2.5|under",
+   "playerId": "4601025",
+   "playerName": "Pelle Larsson",
+   "teamId": "14",
+   "opponentId": "30",
+   "stat": "reb",
+   "line": 2.5,
+   "side": "under",
+   "book": "betmgm",
+   "decimal": 2.2,
+   "american": 120,
+   "sourceUpdatedAt": "2026-12-27T18:59:05Z",
+   "ev": 0.0860597026223483,
+   "pWinFinal": 0.49366350119197644,
+   "pWinRaw": 0.4933194530226425,
+   "pPush": 0,
+   "breakEven": 0.45454545454545453,
+   "mean": 2.8366774079876613,
+   "expMinutes": 26.72013333333333,
+   "flags": [],
+   "matchedGames": 27,
+   "matchedGameIds": [
+    "401909098",
+    "401910177",
+    "401910163",
+    "401910153",
+    "401910134",
+    "401910125",
+    "401910108",
+    "401937111",
+    "401937103",
+    "401910086",
+    "401910070",
+    "401910054",
+    "401909326",
+    "401909317",
+    "401910030",
+    "401910009",
+    "401909963",
+    "401909951",
+    "401909937",
+    "401909935",
+    "401909921",
+    "401909282",
+    "401909881",
+    "401909871",
+    "401909853",
+    "401909847",
+    "401909091"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.22440520342511017,
+    "plusMinutes": -0.04011267575496846,
+    "wideVariance": 0.1629995665607724,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "lower_price",
+    "betmgm": "best"
+   }
+  },
+  {
+   "key": "905903cb978f25e3d19378be9f4d166a|4431678|pts|25.5|under",
+   "playerId": "4431678",
+   "playerName": "Tyrese Maxey",
+   "teamId": "20",
+   "opponentId": "12",
+   "stat": "pts",
+   "line": 25.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 1.85,
+   "american": -118,
+   "sourceUpdatedAt": "2026-12-27T18:59:45Z",
+   "ev": 0.08497684890529938,
+   "pWinFinal": 0.5864739723812429,
+   "pWinRaw": 0.591169185430936,
+   "pPush": 0,
+   "breakEven": 0.5405405405405405,
+   "mean": 23.592268238327073,
+   "expMinutes": 34.30965,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 8,
+   "matchedGameIds": [
+    "401909099",
+    "401910179",
+    "401910159",
+    "401909317",
+    "401910037",
+    "401909985",
+    "401909897",
+    "401909866"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.3296141950206698,
+    "plusMinutes": -0.16214025932526654,
+    "wideVariance": 0.08758003495029032,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "no_market",
+    "betmgm": "no_market"
+   }
+  },
+  {
+   "key": "63b6ce78d173fb2b424ca34daf663502|4397014|ast|3.5|under",
+   "playerId": "4397014",
+   "playerName": "Quentin Grimes",
+   "teamId": "13",
+   "opponentId": "29",
+   "stat": "ast",
+   "line": 3.5,
+   "side": "under",
+   "book": "betmgm",
+   "decimal": 1.91,
+   "american": -110,
+   "sourceUpdatedAt": "2026-12-27T18:57:38Z",
+   "ev": 0.08307032970693895,
+   "pWinFinal": 0.5670525286423764,
+   "pWinRaw": 0.570693229986691,
+   "pPush": 0,
+   "breakEven": 0.5235602094240838,
+   "mean": 3.3462782316784616,
+   "expMinutes": 31.363099999999996,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 6,
+   "matchedGameIds": [
+    "401909099",
+    "401910148",
+    "401910114",
+    "401937115",
+    "401909946",
+    "401909892"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.2043042282959534,
+    "plusMinutes": -0.03329949215505201,
+    "wideVariance": 0.10602214701497714,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "lower_price",
+    "betmgm": "best"
+   }
+  },
+  {
+   "key": "c15b99332759d26013dbcfb249f371cb|5107199|ast|4.5|over",
+   "playerId": "5107199",
+   "playerName": "Daniss Jenkins",
+   "teamId": "8",
+   "opponentId": "22",
+   "stat": "ast",
+   "line": 4.5,
+   "side": "over",
+   "book": "fanduel",
+   "decimal": 1.74,
+   "american": -135,
+   "sourceUpdatedAt": "2026-12-27T19:00:15Z",
+   "ev": 0.08255632874020813,
+   "pWinFinal": 0.6221588096208093,
+   "pWinRaw": 0.6287915757731253,
+   "pPush": 0,
+   "breakEven": 0.5747126436781609,
+   "mean": 5.780184457628011,
+   "expMinutes": 32.1253,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool",
+    "minutes_prior_season"
+   ],
+   "matchedGames": 6,
+   "matchedGameIds": [
+    "401910192",
+    "401810952",
+    "401810399",
+    "401810372",
+    "401809783",
+    "401810069"
+   ],
+   "sensitivity": {
+    "minusMinutes": -0.033535310774485794,
+    "plusMinutes": 0.18431922339621376,
+    "wideVariance": 0.017027983602588004,
+    "failing": [
+     "minutes_minus",
+     "variance_wide"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "best",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "63b6ce78d173fb2b424ca34daf663502|3907498|pts|6.5|under",
+   "playerId": "3907498",
+   "playerName": "Matisse Thybulle",
+   "teamId": "13",
+   "opponentId": "29",
+   "stat": "pts",
+   "line": 6.5,
+   "side": "under",
+   "book": "draftkings",
+   "decimal": 1.86,
+   "american": -116,
+   "sourceUpdatedAt": "2026-12-27T19:00:56Z",
+   "ev": 0.0825543021192584,
+   "pWinFinal": 0.5820184419996013,
+   "pWinRaw": 0.5864717364255153,
+   "pPush": 0,
+   "breakEven": 0.5376344086021505,
+   "mean": 6.346536826844521,
+   "expMinutes": 22.313299999999998,
+   "flags": [
+    "thin_sample",
+    "dispersion_from_base_pool"
+   ],
+   "matchedGames": 5,
+   "matchedGameIds": [
+    "401909099",
+    "401910114",
+    "401937115",
+    "401909946",
+    "401909892"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.2196589875875552,
+    "plusMinutes": -0.039699833372492555,
+    "wideVariance": 0.13207797882287453,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "best",
+    "fanduel": "lower_price",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "c5c7e995033853dc33d3f59eec77f0d5|4066757|pts|9.5|under",
+   "playerId": "4066757",
+   "playerName": "Sam Merrill",
+   "teamId": "5",
+   "opponentId": "27",
+   "stat": "pts",
+   "line": 9.5,
+   "side": "under",
+   "book": "fanduel",
+   "decimal": 1.98,
+   "american": -102,
+   "sourceUpdatedAt": "2026-12-27T19:00:50Z",
+   "ev": 0.08225251671853218,
+   "pWinFinal": 0.5465921801608749,
+   "pWinRaw": 0.5491219611606482,
+   "pPush": 0,
+   "breakEven": 0.5050505050505051,
+   "mean": 9.789354983009368,
+   "expMinutes": 28.162025,
+   "flags": [],
+   "matchedGames": 16,
+   "matchedGameIds": [
+    "401910174",
+    "401910160",
+    "401910152",
+    "401910138",
+    "401910121",
+    "401910093",
+    "401909307",
+    "401910007",
+    "401909289",
+    "401909929",
+    "401909907",
+    "401909900",
+    "401810096",
+    "401810083",
+    "401810080",
+    "401810072"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.21161730642080268,
+    "plusMinutes": -0.037054242172291474,
+    "wideVariance": 0.14285500151389863,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "best",
+    "betmgm": "lower_price"
+   }
+  },
+  {
+   "key": "c9278850beae8cad061017701480f1cd|3155942|pts|14.5|under",
+   "playerId": "3155942",
+   "playerName": "Domantas Sabonis",
+   "teamId": "23",
+   "opponentId": "26",
+   "stat": "pts",
+   "line": 14.5,
+   "side": "under",
+   "book": "fanduel",
+   "decimal": 1.94,
+   "american": -106,
+   "sourceUpdatedAt": "2026-12-27T19:00:12Z",
+   "ev": 0.08170377145025598,
+   "pWinFinal": 0.5575792636341526,
+   "pWinRaw": 0.5607056021445994,
+   "pPush": 0,
+   "breakEven": 0.5154639175257733,
+   "mean": 13.886872307500328,
+   "expMinutes": 31.402224999999998,
+   "flags": [],
+   "matchedGames": 12,
+   "matchedGameIds": [
+    "401910185",
+    "401910161",
+    "401910153",
+    "401910143",
+    "401910103",
+    "401909295",
+    "401909934",
+    "401909913",
+    "401909899",
+    "401909894",
+    "401909879",
+    "401909867"
+   ],
+   "sensitivity": {
+    "minusMinutes": 0.25565032248634423,
+    "plusMinutes": -0.0903599724619909,
+    "wideVariance": 0.11338806958148062,
+    "failing": [
+     "minutes_plus"
+    ],
+    "zeroMinuteCase": false
+   },
+   "books": {
+    "draftkings": "lower_price",
+    "fanduel": "best",
+    "betmgm": "lower_price"
+   }
+  }
+ ],
+ "conditional": [
+  {
+   "subjectPlayerId": "3914044",
+   "subjectPlayerIds": [
+    "3914044"
+   ],
+   "subjectName": "Landry Shamet",
+   "subjectStatus": "questionable",
+   "playerId": "3934672",
+   "playerName": "Jalen Brunson",
+   "teamId": "18",
+   "stat": "pts",
+   "line": 24.5,
+   "side": "over",
+   "book": "betmgm",
+   "decimal": 1.95,
+   "sourceUpdatedAt": "2026-12-27T19:00:37Z",
+   "ev": 0.21690599714880854,
+   "pWinFinal": 0.6240543575122095,
+   "pLossFinal": 0.3759456424877905,
+   "matchedGames": 30,
+   "thin": false,
+   "message": null
+  },
+  {
+   "subjectPlayerId": "3914044",
+   "subjectPlayerIds": [
+    "3914044"
+   ],
+   "subjectName": "Landry Shamet",
+   "subjectStatus": "questionable",
+   "playerId": "3147657",
+   "playerName": "Mikal Bridges",
+   "teamId": "18",
+   "stat": "ast",
+   "line": 3.5,
+   "side": "over",
+   "book": "draftkings",
+   "decimal": 2.21,
+   "sourceUpdatedAt": "2026-12-27T19:00:38Z",
+   "ev": 0.24137126943789344,
+   "pWinFinal": 0.5617064567592278,
+   "pLossFinal": 0.4382935432407722,
+   "matchedGames": 30,
+   "thin": false,
+   "message": null
+  },
+  {
+   "subjectPlayerId": "3914044",
+   "subjectPlayerIds": [
+    "3914044"
+   ],
+   "subjectName": "Landry Shamet",
+   "subjectStatus": "questionable",
+   "playerId": "3147657",
+   "playerName": "Mikal Bridges",
+   "teamId": "18",
+   "stat": "reb",
+   "line": 3.5,
+   "side": "over",
+   "book": "fanduel",
+   "decimal": 1.98,
+   "sourceUpdatedAt": "2026-12-27T19:00:38Z",
+   "ev": 0.12462330840882774,
+   "pWinFinal": 0.5679915699034483,
+   "pLossFinal": 0.43200843009655165,
+   "matchedGames": 30,
+   "thin": false,
+   "message": null
+  },
+  {
+   "subjectPlayerId": "3914044",
+   "subjectPlayerIds": [
+    "3914044"
+   ],
+   "subjectName": "Landry Shamet",
+   "subjectStatus": "questionable",
+   "playerId": "3062679",
+   "playerName": "Josh Hart",
+   "teamId": "18",
+   "stat": "pts",
+   "line": 8.5,
+   "side": "over",
+   "book": "betmgm",
+   "decimal": 1.85,
+   "sourceUpdatedAt": "2026-12-27T19:00:37Z",
+   "ev": 0.3344000605580939,
+   "pWinFinal": 0.7212973300314021,
+   "pLossFinal": 0.27870266996859794,
+   "matchedGames": 27,
+   "thin": false,
+   "message": null
+  },
+  {
+   "subjectPlayerId": "3914044",
+   "subjectPlayerIds": [
+    "3914044"
+   ],
+   "subjectName": "Landry Shamet",
+   "subjectStatus": "questionable",
+   "playerId": "3062679",
+   "playerName": "Josh Hart",
+   "teamId": "18",
+   "stat": "reb",
+   "line": 6.5,
+   "side": "over",
+   "book": "draftkings",
+   "decimal": 1.78,
+   "sourceUpdatedAt": "2026-12-27T19:00:38Z",
+   "ev": 0.11241416126291554,
+   "pWinFinal": 0.624951775990402,
+   "pLossFinal": 0.37504822400959803,
+   "matchedGames": 27,
+   "thin": false,
+   "message": null
+  },
+  {
+   "subjectPlayerId": "3914044",
+   "subjectPlayerIds": [
+    "3914044"
+   ],
+   "subjectName": "Landry Shamet",
+   "subjectStatus": "questionable",
+   "playerId": "3136195",
+   "playerName": "Karl-Anthony Towns",
+   "teamId": "18",
+   "stat": "ast",
+   "line": 3.5,
+   "side": "under",
+   "book": "betmgm",
+   "decimal": 1.95,
+   "sourceUpdatedAt": "2026-12-27T19:00:37Z",
+   "ev": 0.15644885421888322,
+   "pWinFinal": 0.5930506944712222,
+   "pLossFinal": 0.40694930552877784,
+   "matchedGames": 30,
+   "thin": false,
+   "message": null
+  },
+  {
+   "subjectPlayerId": "3914044",
+   "subjectPlayerIds": [
+    "3914044"
+   ],
+   "subjectName": "Landry Shamet",
+   "subjectStatus": "questionable",
+   "playerId": "3934719",
+   "playerName": "OG Anunoby",
+   "teamId": "18",
+   "stat": "pts",
+   "line": 16.5,
+   "side": "under",
+   "book": "betmgm",
+   "decimal": 1.95,
+   "sourceUpdatedAt": "2026-12-27T19:00:37Z",
+   "ev": 0.2844101310520344,
+   "pWinFinal": 0.6586718620779664,
+   "pLossFinal": 0.34132813792203365,
+   "matchedGames": 28,
+   "thin": false,
+   "message": null
+  },
+  {
+   "subjectPlayerId": "4433247",
+   "subjectPlayerIds": [
+    "4433247"
+   ],
+   "subjectName": "Jonathan Kuminga",
+   "subjectStatus": "questionable",
+   "playerId": "4432816",
+   "playerName": "LaMelo Ball",
+   "teamId": "16",
+   "stat": null,
+   "line": null,
+   "side": null,
+   "book": null,
+   "decimal": null,
+   "sourceUpdatedAt": null,
+   "ev": null,
+   "pWinFinal": null,
+   "pLossFinal": null,
+   "matchedGames": 0,
+   "thin": true,
+   "message": "Role change detected. Projection unavailable."
+  },
+  {
+   "subjectPlayerId": "4433247",
+   "subjectPlayerIds": [
+    "4433247"
+   ],
+   "subjectName": "Jonathan Kuminga",
+   "subjectStatus": "questionable",
+   "playerId": "4431671",
+   "playerName": "Jaden McDaniels",
+   "teamId": "16",
+   "stat": null,
+   "line": null,
+   "side": null,
+   "book": null,
+   "decimal": null,
+   "sourceUpdatedAt": null,
+   "ev": null,
+   "pWinFinal": null,
+   "pLossFinal": null,
+   "matchedGames": 0,
+   "thin": true,
+   "message": "Role change detected. Projection unavailable."
+  },
+  {
+   "subjectPlayerId": "4433247",
+   "subjectPlayerIds": [
+    "4433247"
+   ],
+   "subjectName": "Jonathan Kuminga",
+   "subjectStatus": "questionable",
+   "playerId": "4397002",
+   "playerName": "Ayo Dosunmu",
+   "teamId": "16",
+   "stat": null,
+   "line": null,
+   "side": null,
+   "book": null,
+   "decimal": null,
+   "sourceUpdatedAt": null,
+   "ev": null,
+   "pWinFinal": null,
+   "pLossFinal": null,
+   "matchedGames": 0,
+   "thin": true,
+   "message": "Role change detected. Projection unavailable."
+  },
+  {
+   "subjectPlayerId": "4433247",
+   "subjectPlayerIds": [
+    "4433247"
+   ],
+   "subjectName": "Jonathan Kuminga",
+   "subjectStatus": "questionable",
+   "playerId": "3032976",
+   "playerName": "Rudy Gobert",
+   "teamId": "16",
+   "stat": null,
+   "line": null,
+   "side": null,
+   "book": null,
+   "decimal": null,
+   "sourceUpdatedAt": null,
+   "ev": null,
+   "pWinFinal": null,
+   "pLossFinal": null,
+   "matchedGames": 0,
+   "thin": true,
+   "message": "Role change detected. Projection unavailable."
+  }
+ ],
+ "availability": {
+  "1": {
+   "unresolved": true,
+   "status": {}
+  },
+  "5": {
+   "unresolved": false,
+   "status": {
+    "4683747": "out",
+    "4702099": "out",
+    "4702134": "out",
+    "5106261": "out",
+    "5106268": "out"
+   }
+  },
+  "7": {
+   "unresolved": false,
+   "status": {
+    "3978": "out",
+    "4066648": "out",
+    "4592427": "out",
+    "4698719": "out"
+   }
+  },
+  "8": {
+   "unresolved": false,
+   "status": {
+    "2990962": "out",
+    "3908845": "out",
+    "4397882": "questionable",
+    "4432166": "out",
+    "4433621": "out"
+   }
+  },
+  "9": {
+   "unresolved": false,
+   "status": {
+    "3975": "active",
+    "6430": "out",
+    "3102531": "out",
+    "4066436": "out",
+    "4432171": "out"
+   }
+  },
+  "10": {
+   "unresolved": false,
+   "status": {
+    "4432639": "active",
+    "4683860": "out",
+    "5105553": "out",
+    "5105837": "out"
+   }
+  },
+  "11": {
+   "unresolved": true,
+   "status": {}
+  },
+  "12": {
+   "unresolved": true,
+   "status": {}
+  },
+  "13": {
+   "unresolved": false,
+   "status": {
+    "3945274": "out",
+    "4397014": "active",
+    "5060631": "active",
+    "5113969": "questionable"
+   }
+  },
+  "14": {
+   "unresolved": false,
+   "status": {}
+  },
+  "15": {
+   "unresolved": false,
+   "status": {
+    "2991043": "active",
+    "3133628": "out",
+    "3134907": "out",
+    "4432848": "out",
+    "4697268": "out",
+    "4997526": "out",
+    "5105623": "active"
+   }
+  },
+  "16": {
+   "unresolved": false,
+   "status": {
+    "3934673": "out",
+    "4432247": "out",
+    "4432847": "out",
+    "4433247": "questionable",
+    "4592492": "out",
+    "4594268": "out",
+    "5157587": "out",
+    "5279133": "out"
+   }
+  },
+  "17": {
+   "unresolved": false,
+   "status": {
+    "5037873": "out",
+    "5174655": "out",
+    "5242502": "out",
+    "5279130": "out"
+   }
+  },
+  "18": {
+   "unresolved": false,
+   "status": {
+    "3914044": "questionable",
+    "4431823": "out",
+    "5289900": "out"
+   }
+  },
+  "19": {
+   "unresolved": false,
+   "status": {
+    "4065654": "out",
+    "4348700": "out",
+    "4397140": "questionable",
+    "4432573": "out",
+    "4566434": "out",
+    "5214637": "out",
+    "5239561": "out"
+   }
+  },
+  "20": {
+   "unresolved": false,
+   "status": {
+    "3059318": "out"
+   }
+  },
+  "22": {
+   "unresolved": false,
+   "status": {
+    "6606": "out",
+    "4066211": "out",
+    "4578893": "out",
+    "4706557": "out",
+    "4914336": "out"
+   }
+  },
+  "23": {
+   "unresolved": false,
+   "status": {
+    "4395650": "out",
+    "4594327": "out",
+    "4709131": "out",
+    "5107897": "out"
+   }
+  },
+  "24": {
+   "unresolved": false,
+   "status": {
+    "3134916": "out",
+    "4066259": "out",
+    "4395723": "out",
+    "5104157": "out"
+   }
+  },
+  "25": {
+   "unresolved": false,
+   "status": {
+    "2991350": "out",
+    "4222252": "out",
+    "4278073": "out",
+    "4432823": "out",
+    "4433255": "out",
+    "4593803": "out",
+    "4683692": "out",
+    "4900671": "out"
+   }
+  },
+  "26": {
+   "unresolved": false,
+   "status": {
+    "3102530": "out",
+    "4432811": "out",
+    "4433618": "out",
+    "4684682": "out",
+    "5041955": "out"
+   }
+  },
+  "27": {
+   "unresolved": false,
+   "status": {
+    "4432907": "out",
+    "4606840": "out",
+    "4997537": "out",
+    "5144126": "questionable",
+    "5174563": "out"
+   }
+  },
+  "29": {
+   "unresolved": true,
+   "status": {}
+  },
+  "30": {
+   "unresolved": false,
+   "status": {
+    "4395651": "out",
+    "4396971": "out",
+    "4433249": "out",
+    "5061575": "out"
+   }
+  }
+ },
+ "coverage": {
+  "prop_market": 143,
+  "supported": 63,
+  "too_few_games": 31,
+  "unresolved_status": 12,
+  "teammate_role": 13,
+  "unmatched_name": 0,
+  "stale_or_invalid_odds": 0,
+  "player_out": 1,
+  "report_not_submitted": 23
+ },
+ "unmatchedNames": 0,
+ "anomalies": [],
+ "emptyReason": null,
+ "missingEvents": [],
+ "closeCollected": false,
+ "dryRun": true
+}

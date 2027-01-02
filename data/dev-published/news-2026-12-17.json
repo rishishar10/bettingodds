@@ -1,0 +1,243 @@
+{
+ "checkedAt": "2026-12-18T05:26:20.596Z",
+ "officialReport": {
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_08_45PM.pdf",
+  "timeUtc": "2026-12-18T01:45:00.000Z"
+ },
+ "espnNotesAfterPublish": 11,
+ "changes": [
+  {
+   "playerId": "4712863",
+   "playerName": "Mouhamed Gueye",
+   "teamId": "1",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-18T01:45:00.000Z",
+   "note": "Injury/Illness - Left Foot Fracture"
+  },
+  {
+   "playerId": "4701230",
+   "playerName": "Jalen Johnson",
+   "teamId": "1",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-18T01:45:00.000Z",
+   "note": "Injury/Illness - Left Ankle Sprain"
+  },
+  {
+   "playerId": "2490149",
+   "playerName": "CJ McCollum",
+   "teamId": "1",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-18T01:45:00.000Z",
+   "note": "Injury/Illness - Left Calf Strain"
+  },
+  {
+   "playerId": "4873201",
+   "playerName": "Asa Newell",
+   "teamId": "1",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-18T01:45:00.000Z",
+   "note": "Injury/Illness - Left Great toe surgery"
+  },
+  {
+   "playerId": "5279129",
+   "playerName": "Sergio de Larrea",
+   "teamId": "6",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-17T23:45:00.000Z",
+   "note": "Injury/Illness - Right Knee Sprain"
+  },
+  {
+   "playerId": "5105806",
+   "playerName": "Jett Howard",
+   "teamId": "6",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-17T23:45:00.000Z",
+   "note": "Injury/Illness - Right Knee Sprain"
+  },
+  {
+   "playerId": "6442",
+   "playerName": "Kyrie Irving",
+   "teamId": "6",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-17T23:45:00.000Z",
+   "note": "Injury/Illness - Left Knee Injury Management"
+  },
+  {
+   "playerId": "5106040",
+   "playerName": "Tobi Lawal",
+   "teamId": "6",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-17T23:45:00.000Z",
+   "note": "Injury/Illness - Left Ankle Sprain"
+  },
+  {
+   "playerId": "4683688",
+   "playerName": "Dereck Lively II",
+   "teamId": "6",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-17T23:45:00.000Z",
+   "note": "Injury/Illness - Right Foot Surgery"
+  },
+  {
+   "playerId": "4278078",
+   "playerName": "P.J. Washington",
+   "teamId": "6",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-17T23:45:00.000Z",
+   "note": "Injury/Illness - Left Fourth Finger Sprain"
+  },
+  {
+   "playerId": "4592427",
+   "playerName": "Spencer Jones",
+   "teamId": "7",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-18T01:45:00.000Z",
+   "note": "Injury/Illness - Left Thumb Sprain"
+  },
+  {
+   "playerId": "5105592",
+   "playerName": "Cam Whitmore",
+   "teamId": "7",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-18T01:45:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "5157066",
+   "playerName": "Johnny Furphy",
+   "teamId": "11",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-17T23:45:00.000Z",
+   "note": "Return to Competition Reconditioning"
+  },
+  {
+   "playerId": "4396993",
+   "playerName": "Tyrese Haliburton",
+   "teamId": "11",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-17T23:45:00.000Z",
+   "note": "Injury/Illness - Left Hamstring Tightness / Soreness"
+  },
+  {
+   "playerId": "4592829",
+   "playerName": "Quenton Jackson",
+   "teamId": "11",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-17T23:45:00.000Z",
+   "note": "Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture)"
+  },
+  {
+   "playerId": "4433076",
+   "playerName": "Ben Sheppard",
+   "teamId": "11",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-17T23:45:00.000Z",
+   "note": "Injury/Illness - Left Meniscus Surgery"
+  },
+  {
+   "playerId": "4432446",
+   "playerName": "Jabari Walker",
+   "teamId": "20",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-17T23:45:00.000Z",
+   "note": "Injury/Illness - Illness"
+  },
+  {
+   "playerId": "3995",
+   "playerName": "Jrue Holiday",
+   "teamId": "22",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-17T23:45:00.000Z",
+   "note": "Injury/Illness - Left Shoulder Strain"
+  },
+  {
+   "playerId": "4578893",
+   "playerName": "Vit Krejci",
+   "teamId": "22",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-17T23:45:00.000Z",
+   "note": "Injury/Illness - Left Ankle Fracture"
+  },
+  {
+   "playerId": "6606",
+   "playerName": "Damian Lillard",
+   "teamId": "22",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-17T23:45:00.000Z",
+   "note": "Injury/Illness - Right Calf Injury Management"
+  },
+  {
+   "playerId": "4914336",
+   "playerName": "Shaedon Sharpe",
+   "teamId": "22",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-17T23:45:00.000Z",
+   "note": "Injury/Illness - Right Meniscus Surgery"
+  }
+ ],
+ "rows": {},
+ "update": null
+}

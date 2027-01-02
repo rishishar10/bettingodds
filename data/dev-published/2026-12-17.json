@@ -1,0 +1,57 @@
+{
+ "boardDate": "2026-12-17",
+ "publishedAt": "2026-12-17T19:01:17.881Z",
+ "buildTimeUtc": "2026-12-17T19:01:12.236Z",
+ "modelVersion": "heuristic-v2",
+ "label": "disagreement only, no demonstrated edge",
+ "shrunk": true,
+ "SHRINK": 0.9485,
+ "ruleHash": null,
+ "evMin": 0.08,
+ "injury": null,
+ "games": [
+  {
+   "gameId": "401910130",
+   "tipUtc": "2026-12-18T00:00:00.000Z",
+   "home": "IND",
+   "away": "POR",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910131",
+   "tipUtc": "2026-12-18T00:00:00.000Z",
+   "home": "PHI",
+   "away": "DAL",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910132",
+   "tipUtc": "2026-12-18T02:00:00.000Z",
+   "home": "DEN",
+   "away": "ATL",
+   "hasOdds": false,
+   "eventId": null
+  }
+ ],
+ "teams": {
+  "1": "ATL",
+  "6": "DAL",
+  "7": "DEN",
+  "11": "IND",
+  "20": "PHI",
+  "22": "POR"
+ },
+ "rows": [],
+ "conditional": [],
+ "coverage": {},
+ "unmatchedNames": 0,
+ "anomalies": [],
+ "emptyReason": "Light slate (3 games) skipped to save free-plan odds credits.",
+ "availability": {},
+ "missingEvents": [],
+ "closeCollected": false,
+ "dryRun": true,
+ "skipped": true
+}

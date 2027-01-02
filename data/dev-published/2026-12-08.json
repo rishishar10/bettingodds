@@ -1,0 +1,47 @@
+{
+ "boardDate": "2026-12-08",
+ "publishedAt": "2026-12-08T19:01:02.940Z",
+ "buildTimeUtc": "2026-12-08T19:00:50.933Z",
+ "modelVersion": "heuristic-v2",
+ "label": "disagreement only, no demonstrated edge",
+ "shrunk": true,
+ "SHRINK": 0.9485,
+ "ruleHash": null,
+ "evMin": 0.08,
+ "injury": null,
+ "games": [
+  {
+   "gameId": "401937079",
+   "tipUtc": "2026-12-09T00:00:00.000Z",
+   "home": "ATL",
+   "away": "BOS",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401937080",
+   "tipUtc": "2026-12-09T02:30:00.000Z",
+   "home": "MEM",
+   "away": "SA",
+   "hasOdds": false,
+   "eventId": null
+  }
+ ],
+ "teams": {
+  "1": "ATL",
+  "2": "BOS",
+  "24": "SA",
+  "29": "MEM"
+ },
+ "rows": [],
+ "conditional": [],
+ "coverage": {},
+ "unmatchedNames": 0,
+ "anomalies": [],
+ "emptyReason": "Light slate (2 games) skipped to save free-plan odds credits.",
+ "availability": {},
+ "missingEvents": [],
+ "closeCollected": false,
+ "dryRun": true,
+ "skipped": true
+}

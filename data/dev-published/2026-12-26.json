@@ -1,0 +1,107 @@
+{
+ "boardDate": "2026-12-26",
+ "publishedAt": "2026-12-26T19:01:19.808Z",
+ "buildTimeUtc": "2026-12-26T19:00:58.722Z",
+ "modelVersion": "heuristic-v2",
+ "label": "disagreement only, no demonstrated edge",
+ "shrunk": true,
+ "SHRINK": 0.9485,
+ "ruleHash": null,
+ "evMin": 0.08,
+ "injury": null,
+ "games": [
+  {
+   "gameId": "401910187",
+   "tipUtc": "2026-12-26T18:00:00.000Z",
+   "home": "WSH",
+   "away": "POR",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910188",
+   "tipUtc": "2026-12-26T20:30:00.000Z",
+   "home": "ATL",
+   "away": "CHA",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910189",
+   "tipUtc": "2026-12-26T22:00:00.000Z",
+   "home": "UTAH",
+   "away": "IND",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910190",
+   "tipUtc": "2026-12-26T23:00:00.000Z",
+   "home": "BKN",
+   "away": "NO",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910191",
+   "tipUtc": "2026-12-27T00:00:00.000Z",
+   "home": "ORL",
+   "away": "TOR",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910192",
+   "tipUtc": "2026-12-27T01:00:00.000Z",
+   "home": "CHI",
+   "away": "DET",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910193",
+   "tipUtc": "2026-12-27T01:00:00.000Z",
+   "home": "DAL",
+   "away": "PHX",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910194",
+   "tipUtc": "2026-12-27T03:30:00.000Z",
+   "home": "LAC",
+   "away": "MEM",
+   "hasOdds": false,
+   "eventId": null
+  }
+ ],
+ "teams": {
+  "1": "ATL",
+  "3": "NO",
+  "4": "CHI",
+  "6": "DAL",
+  "8": "DET",
+  "11": "IND",
+  "12": "LAC",
+  "17": "BKN",
+  "19": "ORL",
+  "21": "PHX",
+  "22": "POR",
+  "26": "UTAH",
+  "27": "WSH",
+  "28": "TOR",
+  "29": "MEM",
+  "30": "CHA"
+ },
+ "rows": [],
+ "conditional": [],
+ "coverage": {},
+ "unmatchedNames": 0,
+ "anomalies": [],
+ "emptyReason": "Skipped to save free-plan odds credits for bigger slates before they reset (92 left, 3 bigger slates still to cover).",
+ "availability": {},
+ "missingEvents": [],
+ "closeCollected": false,
+ "dryRun": true,
+ "skipped": true
+}

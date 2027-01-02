@@ -1,0 +1,117 @@
+{
+ "boardDate": "2026-12-29",
+ "publishedAt": "2026-12-29T19:01:26.614Z",
+ "buildTimeUtc": "2026-12-29T19:01:07.640Z",
+ "modelVersion": "heuristic-v2",
+ "label": "disagreement only, no demonstrated edge",
+ "shrunk": true,
+ "SHRINK": 0.9485,
+ "ruleHash": null,
+ "evMin": 0.08,
+ "injury": null,
+ "games": [
+  {
+   "gameId": "401910211",
+   "tipUtc": "2026-12-30T00:00:00.000Z",
+   "home": "ATL",
+   "away": "CHI",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910212",
+   "tipUtc": "2026-12-30T00:00:00.000Z",
+   "home": "CHA",
+   "away": "ORL",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910213",
+   "tipUtc": "2026-12-30T00:00:00.000Z",
+   "home": "IND",
+   "away": "LAC",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910214",
+   "tipUtc": "2026-12-30T01:00:00.000Z",
+   "home": "DAL",
+   "away": "MIA",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910215",
+   "tipUtc": "2026-12-30T01:00:00.000Z",
+   "home": "MEM",
+   "away": "SA",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910216",
+   "tipUtc": "2026-12-30T01:00:00.000Z",
+   "home": "OKC",
+   "away": "MIL",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910217",
+   "tipUtc": "2026-12-30T03:00:00.000Z",
+   "home": "POR",
+   "away": "BKN",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910218",
+   "tipUtc": "2026-12-30T03:00:00.000Z",
+   "home": "SAC",
+   "away": "PHI",
+   "hasOdds": false,
+   "eventId": null
+  },
+  {
+   "gameId": "401910219",
+   "tipUtc": "2026-12-30T03:30:00.000Z",
+   "home": "LAL",
+   "away": "HOU",
+   "hasOdds": false,
+   "eventId": null
+  }
+ ],
+ "teams": {
+  "1": "ATL",
+  "4": "CHI",
+  "6": "DAL",
+  "10": "HOU",
+  "11": "IND",
+  "12": "LAC",
+  "13": "LAL",
+  "14": "MIA",
+  "15": "MIL",
+  "17": "BKN",
+  "19": "ORL",
+  "20": "PHI",
+  "22": "POR",
+  "23": "SAC",
+  "24": "SA",
+  "25": "OKC",
+  "29": "MEM",
+  "30": "CHA"
+ },
+ "rows": [],
+ "conditional": [],
+ "coverage": {},
+ "unmatchedNames": 0,
+ "anomalies": [],
+ "emptyReason": "Skipped to save free-plan odds credits for bigger slates before they reset (56 left, 2 bigger slates still to cover).",
+ "availability": {},
+ "missingEvents": [],
+ "closeCollected": false,
+ "dryRun": true,
+ "skipped": true
+}

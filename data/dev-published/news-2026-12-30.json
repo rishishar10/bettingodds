@@ -1,0 +1,133 @@
+{
+ "checkedAt": "2026-12-31T06:25:06.464Z",
+ "officialReport": {
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_09_45PM.pdf",
+  "timeUtc": "2026-12-31T02:45:00.000Z"
+ },
+ "espnNotesAfterPublish": 21,
+ "changes": [
+  {
+   "playerId": "4278104",
+   "playerName": "Michael Porter Jr.",
+   "teamId": "3",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-30T23:45:00.000Z",
+   "note": "Injury/Illness - Illness"
+  },
+  {
+   "playerId": "3134903",
+   "playerName": "Gary Payton II",
+   "teamId": "9",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-31T02:45:00.000Z",
+   "note": "Injury/Illness - Left Knee Effusion / Swelling"
+  },
+  {
+   "playerId": "3202",
+   "playerName": "Kevin Durant",
+   "teamId": "10",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-31T02:45:00.000Z",
+   "note": "Rest"
+  },
+  {
+   "playerId": "4433192",
+   "playerName": "Tari Eason",
+   "teamId": "10",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-31T02:45:00.000Z",
+   "note": "Injury/Illness - Left IT Band Tightness"
+  },
+  {
+   "playerId": "5105553",
+   "playerName": "Julian Phillips",
+   "teamId": "10",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-31T02:45:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "2991230",
+   "playerName": "Fred VanVleet",
+   "teamId": "10",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-31T02:45:00.000Z",
+   "note": "Injury/Illness - Right Knee Injury Management"
+  },
+  {
+   "playerId": "3059318",
+   "playerName": "Joel Embiid",
+   "teamId": "20",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-31T01:45:00.000Z",
+   "note": "Sprain/Bone Bruise Injury"
+  },
+  {
+   "playerId": "1966",
+   "playerName": "LeBron James",
+   "teamId": "20",
+   "from": "unknown",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-31T01:45:00.000Z",
+   "note": "Injury/Illness - Low Back/Sciatica Management"
+  },
+  {
+   "playerId": "4066268",
+   "playerName": "Duop Reath",
+   "teamId": "21",
+   "from": "active",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-31T01:45:00.000Z",
+   "note": "G League - Two- Way"
+  },
+  {
+   "playerId": "4397077",
+   "playerName": "Jaxson Hayes",
+   "teamId": "26",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-31T01:45:00.000Z",
+   "note": "Injury/Illness - Left Knee Tendinitis"
+  },
+  {
+   "playerId": "4395724",
+   "playerName": "Immanuel Quickley",
+   "teamId": "28",
+   "from": "questionable",
+   "to": "out",
+   "status": "out",
+   "source": "official",
+   "sourceTime": "2026-12-31T00:15:00.000Z",
+   "note": "Injury/Illness - Right Finger Sprain"
+  }
+ ],
+ "rows": {},
+ "update": null
+}
